@@ -1,0 +1,6825 @@
+fileFormatVersion: 2
+guid: d36dc92d3fc02d142ae69eb62aed6965
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1828164201807254471
+    second: spriteTanque_0
+  - first:
+      213: -8805148693598878034
+    second: spriteTanque_1
+  - first:
+      213: -1032749665591791260
+    second: spriteTanque_2
+  - first:
+      213: -8808348285509163489
+    second: spriteTanque_3
+  - first:
+      213: 3223949352247320344
+    second: spriteTanque_4
+  - first:
+      213: 1836929094750142813
+    second: spriteTanque_5
+  - first:
+      213: -3818376468243016881
+    second: spriteTanque_6
+  - first:
+      213: 4981146395101784718
+    second: spriteTanque_7
+  - first:
+      213: 8129619187282121451
+    second: spriteTanque_8
+  - first:
+      213: -9203231360813845595
+    second: spriteTanque_9
+  - first:
+      213: -7548492933730531715
+    second: spriteTanque_10
+  - first:
+      213: 1816119450143009970
+    second: spriteTanque_11
+  - first:
+      213: -1468682984312839747
+    second: spriteTanque_12
+  - first:
+      213: 2702523015457514228
+    second: spriteTanque_13
+  - first:
+      213: 132304316595378846
+    second: spriteTanque_14
+  - first:
+      213: -1469228574416433905
+    second: spriteTanque_15
+  - first:
+      213: 8619336254135183007
+    second: spriteTanque_16
+  - first:
+      213: 1519460767307684847
+    second: spriteTanque_17
+  - first:
+      213: -9121787777202169533
+    second: spriteTanque_18
+  - first:
+      213: -1554284888520168957
+    second: spriteTanque_19
+  - first:
+      213: -2532808783916457159
+    second: spriteTanque_20
+  - first:
+      213: -4400386620708652325
+    second: spriteTanque_21
+  - first:
+      213: 1519076751812176572
+    second: spriteTanque_22
+  - first:
+      213: 6121622933014545740
+    second: spriteTanque_23
+  - first:
+      213: 2804705686954910521
+    second: spriteTanque_24
+  - first:
+      213: -377729946160159736
+    second: spriteTanque_25
+  - first:
+      213: -7447658431845692319
+    second: spriteTanque_26
+  - first:
+      213: -4701103803316464358
+    second: spriteTanque_27
+  - first:
+      213: 3459658350724578961
+    second: spriteTanque_28
+  - first:
+      213: -5142848786021707091
+    second: spriteTanque_29
+  - first:
+      213: -3177744794072402141
+    second: spriteTanque_30
+  - first:
+      213: -2801431626142710065
+    second: spriteTanque_31
+  - first:
+      213: 8765052002856222115
+    second: spriteTanque_32
+  - first:
+      213: 4141216086487623060
+    second: spriteTanque_33
+  - first:
+      213: 1456197719712203879
+    second: spriteTanque_34
+  - first:
+      213: 4271593046250717530
+    second: spriteTanque_35
+  - first:
+      213: -4908631106529460170
+    second: spriteTanque_36
+  - first:
+      213: 8202843442637389580
+    second: spriteTanque_37
+  - first:
+      213: 9140639358606287344
+    second: spriteTanque_38
+  - first:
+      213: -31217668087143950
+    second: spriteTanque_39
+  - first:
+      213: 6287822373638453064
+    second: spriteTanque_40
+  - first:
+      213: 6144915640204784150
+    second: spriteTanque_41
+  - first:
+      213: -5092170997606297775
+    second: spriteTanque_42
+  - first:
+      213: -1541407855977890684
+    second: spriteTanque_43
+  - first:
+      213: 5568979039262495266
+    second: spriteTanque_44
+  - first:
+      213: -3973138175497254844
+    second: spriteTanque_45
+  - first:
+      213: 1234730560953161839
+    second: spriteTanque_46
+  - first:
+      213: -4046591326083664364
+    second: spriteTanque_47
+  - first:
+      213: 137622979540292365
+    second: spriteTanque_48
+  - first:
+      213: -3945696918086596148
+    second: spriteTanque_49
+  - first:
+      213: 5660298558398496796
+    second: spriteTanque_50
+  - first:
+      213: -8453771718403271594
+    second: spriteTanque_51
+  - first:
+      213: 6942402243850912155
+    second: spriteTanque_52
+  - first:
+      213: -5691614397360730964
+    second: spriteTanque_53
+  - first:
+      213: -6276765001935565631
+    second: spriteTanque_54
+  - first:
+      213: 2663991810965529147
+    second: spriteTanque_55
+  - first:
+      213: -6556866747060946481
+    second: spriteTanque_56
+  - first:
+      213: 918195678843445913
+    second: spriteTanque_57
+  - first:
+      213: 791423371129837864
+    second: spriteTanque_58
+  - first:
+      213: -5978788506556344201
+    second: spriteTanque_59
+  - first:
+      213: 7336713466034792369
+    second: spriteTanque_60
+  - first:
+      213: -1145041554055990318
+    second: spriteTanque_61
+  - first:
+      213: -5213806117783931985
+    second: spriteTanque_62
+  - first:
+      213: -7889873389169036939
+    second: spriteTanque_63
+  - first:
+      213: -7324298108236136718
+    second: spriteTanque_64
+  - first:
+      213: 2660349056386165012
+    second: spriteTanque_65
+  - first:
+      213: -4468350142958217180
+    second: spriteTanque_66
+  - first:
+      213: 8906622131909519625
+    second: spriteTanque_67
+  - first:
+      213: -2660578372623264448
+    second: spriteTanque_68
+  - first:
+      213: -2350808160729185170
+    second: spriteTanque_69
+  - first:
+      213: -6675412305546857734
+    second: spriteTanque_70
+  - first:
+      213: -562933484979838823
+    second: spriteTanque_71
+  - first:
+      213: 879863783323248826
+    second: spriteTanque_72
+  - first:
+      213: -6688618763384429935
+    second: spriteTanque_73
+  - first:
+      213: -3336671837934766345
+    second: spriteTanque_74
+  - first:
+      213: -5683785790500198583
+    second: spriteTanque_75
+  - first:
+      213: 6390711361295313721
+    second: spriteTanque_76
+  - first:
+      213: 7953860303881198872
+    second: spriteTanque_77
+  - first:
+      213: -5404042469242447073
+    second: spriteTanque_78
+  - first:
+      213: 3672685003726446754
+    second: spriteTanque_79
+  - first:
+      213: 1917136266961445729
+    second: spriteTanque_80
+  - first:
+      213: 7027924222143349910
+    second: spriteTanque_81
+  - first:
+      213: 2952247338374308398
+    second: spriteTanque_82
+  - first:
+      213: -8735158369186218657
+    second: spriteTanque_83
+  - first:
+      213: 5064075406242996745
+    second: spriteTanque_84
+  - first:
+      213: 8891801382910087846
+    second: spriteTanque_85
+  - first:
+      213: -4293488503985383595
+    second: spriteTanque_86
+  - first:
+      213: -7158350892658354390
+    second: spriteTanque_87
+  - first:
+      213: -1312382673874793377
+    second: spriteTanque_88
+  - first:
+      213: -901434155314864677
+    second: spriteTanque_89
+  - first:
+      213: -7431991098245958085
+    second: spriteTanque_90
+  - first:
+      213: -4030102102066941769
+    second: spriteTanque_91
+  - first:
+      213: 6912072589609951410
+    second: spriteTanque_92
+  - first:
+      213: 5887512197004130006
+    second: spriteTanque_93
+  - first:
+      213: 5902045431049619527
+    second: spriteTanque_94
+  - first:
+      213: -6972439043425282560
+    second: spriteTanque_95
+  - first:
+      213: 4409099262482530131
+    second: spriteTanque_96
+  - first:
+      213: -5492321009888687340
+    second: spriteTanque_97
+  - first:
+      213: -3798325852092798419
+    second: spriteTanque_98
+  - first:
+      213: 4771934741441469056
+    second: spriteTanque_99
+  - first:
+      213: 5692685203875583613
+    second: spriteTanque_100
+  - first:
+      213: 3859961764315749759
+    second: spriteTanque_101
+  - first:
+      213: 2644162791815992546
+    second: spriteTanque_102
+  - first:
+      213: -3280085004917432268
+    second: spriteTanque_103
+  - first:
+      213: 6425288149754511404
+    second: spriteTanque_104
+  - first:
+      213: 312868789482574393
+    second: spriteTanque_105
+  - first:
+      213: -5746512850321891167
+    second: spriteTanque_106
+  - first:
+      213: -4256309800331143054
+    second: spriteTanque_107
+  - first:
+      213: -2828712279319503272
+    second: spriteTanque_108
+  - first:
+      213: 4127625668542662350
+    second: spriteTanque_109
+  - first:
+      213: -8370669625893283930
+    second: spriteTanque_110
+  - first:
+      213: -6042962351054245998
+    second: spriteTanque_111
+  - first:
+      213: 605371033353894499
+    second: spriteTanque_112
+  - first:
+      213: 3797061595835233136
+    second: spriteTanque_113
+  - first:
+      213: -1337442695634333819
+    second: spriteTanque_114
+  - first:
+      213: -5437338427006835642
+    second: spriteTanque_115
+  - first:
+      213: -8572095486600853868
+    second: spriteTanque_116
+  - first:
+      213: 4008197720493467205
+    second: spriteTanque_117
+  - first:
+      213: 1630251171971879850
+    second: spriteTanque_118
+  - first:
+      213: 6973379207534797369
+    second: spriteTanque_119
+  - first:
+      213: 2155876633479683426
+    second: spriteTanque_120
+  - first:
+      213: 3923010737445424912
+    second: spriteTanque_121
+  - first:
+      213: -1109419100125146027
+    second: spriteTanque_122
+  - first:
+      213: -7890515510039146708
+    second: spriteTanque_123
+  - first:
+      213: 2921868025862618609
+    second: spriteTanque_124
+  - first:
+      213: 5756597149235396658
+    second: spriteTanque_125
+  - first:
+      213: 3324423204117946528
+    second: spriteTanque_126
+  - first:
+      213: -2126735478828941725
+    second: spriteTanque_127
+  - first:
+      213: -3686974820944506932
+    second: spriteTanque_128
+  - first:
+      213: 6803482805448340358
+    second: spriteTanque_129
+  - first:
+      213: -1205497202362015400
+    second: spriteTanque_130
+  - first:
+      213: 1406059277673211091
+    second: spriteTanque_131
+  - first:
+      213: 2130280431074051553
+    second: spriteTanque_132
+  - first:
+      213: 1902900588451118917
+    second: spriteTanque_133
+  - first:
+      213: -3511990490779841584
+    second: spriteTanque_134
+  - first:
+      213: -8617251130877876000
+    second: spriteTanque_135
+  - first:
+      213: -2265825499205932563
+    second: spriteTanque_136
+  - first:
+      213: -1520644302568643928
+    second: spriteTanque_137
+  - first:
+      213: -7890570106556644785
+    second: spriteTanque_138
+  - first:
+      213: -3954210388911921191
+    second: spriteTanque_139
+  - first:
+      213: -5155140259960764121
+    second: spriteTanque_140
+  - first:
+      213: 4221064339087643599
+    second: spriteTanque_141
+  - first:
+      213: 1657102018343747603
+    second: spriteTanque_142
+  - first:
+      213: -3926826963762179843
+    second: spriteTanque_143
+  - first:
+      213: -8243405257330869433
+    second: spriteTanque_144
+  - first:
+      213: 4412383897202277501
+    second: spriteTanque_145
+  - first:
+      213: 5895856720550786792
+    second: spriteTanque_146
+  - first:
+      213: 6334266682466812812
+    second: spriteTanque_147
+  - first:
+      213: -7607046641214367738
+    second: spriteTanque_148
+  - first:
+      213: 4793416505031967533
+    second: spriteTanque_149
+  - first:
+      213: 1530253995858069597
+    second: spriteTanque_150
+  - first:
+      213: 3493085110156454698
+    second: spriteTanque_151
+  - first:
+      213: -3577364202199625191
+    second: spriteTanque_152
+  - first:
+      213: -2312515592802464444
+    second: spriteTanque_153
+  - first:
+      213: 8785466122279432194
+    second: spriteTanque_154
+  - first:
+      213: 7577485173255570866
+    second: spriteTanque_155
+  - first:
+      213: -6654881659526122035
+    second: spriteTanque_156
+  - first:
+      213: -7825333307967042940
+    second: spriteTanque_157
+  - first:
+      213: -1757744567006336921
+    second: spriteTanque_158
+  - first:
+      213: 851070123047644926
+    second: spriteTanque_159
+  - first:
+      213: 4425943349629829677
+    second: spriteTanque_160
+  - first:
+      213: -6914200586929308442
+    second: spriteTanque_161
+  - first:
+      213: -8490984089211135759
+    second: spriteTanque_162
+  - first:
+      213: 9080101847128473144
+    second: spriteTanque_163
+  - first:
+      213: -6882518705156506114
+    second: spriteTanque_164
+  - first:
+      213: -9177380595914325862
+    second: spriteTanque_165
+  - first:
+      213: 4160476952377162526
+    second: spriteTanque_166
+  - first:
+      213: -7600261179906430829
+    second: spriteTanque_167
+  - first:
+      213: -6290893096437674106
+    second: spriteTanque_168
+  - first:
+      213: 4186889632837717162
+    second: spriteTanque_169
+  - first:
+      213: 5319869725176139594
+    second: spriteTanque_170
+  - first:
+      213: -3114160230919515621
+    second: spriteTanque_171
+  - first:
+      213: -2678321497098873664
+    second: spriteTanque_172
+  - first:
+      213: -4913216695424574092
+    second: spriteTanque_173
+  - first:
+      213: 8751078619757401999
+    second: spriteTanque_174
+  - first:
+      213: -4200507415871535640
+    second: spriteTanque_175
+  - first:
+      213: -5888425378042069752
+    second: spriteTanque_176
+  - first:
+      213: 4441771911565241669
+    second: spriteTanque_177
+  - first:
+      213: -2379819267697199772
+    second: spriteTanque_178
+  - first:
+      213: 1478262933960210727
+    second: spriteTanque_179
+  - first:
+      213: 2303381321407116757
+    second: spriteTanque_180
+  - first:
+      213: -4937274172066664992
+    second: spriteTanque_181
+  - first:
+      213: -8221335925371551686
+    second: spriteTanque_182
+  - first:
+      213: 2224619212509279342
+    second: spriteTanque_183
+  - first:
+      213: -7555737163046105417
+    second: spriteTanque_184
+  - first:
+      213: -1736141696917495795
+    second: spriteTanque_185
+  - first:
+      213: 6523063348130716681
+    second: spriteTanque_186
+  - first:
+      213: -5189835054462465006
+    second: spriteTanque_187
+  - first:
+      213: 1372460725830639085
+    second: spriteTanque_188
+  - first:
+      213: -2558616423943697077
+    second: spriteTanque_189
+  - first:
+      213: 4567387829212754094
+    second: spriteTanque_190
+  - first:
+      213: -1904410306494791632
+    second: spriteTanque_191
+  - first:
+      213: -1080784144737191064
+    second: spriteTanque_192
+  - first:
+      213: -1934068787691966291
+    second: spriteTanque_193
+  - first:
+      213: 2326665250795653471
+    second: spriteTanque_194
+  - first:
+      213: -1752676397786371128
+    second: spriteTanque_195
+  - first:
+      213: 2898150004689565962
+    second: spriteTanque_196
+  - first:
+      213: 8628918170629677185
+    second: spriteTanque_197
+  - first:
+      213: -7720301656593417536
+    second: spriteTanque_198
+  - first:
+      213: -2521854817236156672
+    second: spriteTanque_199
+  - first:
+      213: 8489687087282663976
+    second: spriteTanque_200
+  - first:
+      213: 2090873028381613986
+    second: spriteTanque_201
+  - first:
+      213: -4171044748830389111
+    second: spriteTanque_202
+  - first:
+      213: 8463979205422325029
+    second: spriteTanque_203
+  - first:
+      213: 487344194019211999
+    second: spriteTanque_204
+  - first:
+      213: 373979669121476336
+    second: spriteTanque_205
+  - first:
+      213: -5614958616628786116
+    second: spriteTanque_206
+  - first:
+      213: 5616018144024642910
+    second: spriteTanque_207
+  - first:
+      213: 1297008609717525491
+    second: spriteTanque_208
+  - first:
+      213: -1815889194680493134
+    second: spriteTanque_209
+  - first:
+      213: -1541067527677199759
+    second: spriteTanque_210
+  - first:
+      213: -620247597821289296
+    second: spriteTanque_211
+  - first:
+      213: -7497298320670607602
+    second: spriteTanque_212
+  - first:
+      213: 2443251463651325975
+    second: spriteTanque_213
+  - first:
+      213: 4405802394563091307
+    second: spriteTanque_214
+  - first:
+      213: 1521207677826845453
+    second: spriteTanque_215
+  - first:
+      213: 1258141111393455042
+    second: spriteTanque_216
+  - first:
+      213: -3263933660834293818
+    second: spriteTanque_217
+  - first:
+      213: -7076404445283807686
+    second: spriteTanque_218
+  - first:
+      213: 3714755574806551109
+    second: spriteTanque_219
+  - first:
+      213: 2669804793512050556
+    second: spriteTanque_220
+  - first:
+      213: 7297036414538465113
+    second: spriteTanque_221
+  - first:
+      213: -8828340996806634775
+    second: spriteTanque_222
+  - first:
+      213: 522089783687000247
+    second: spriteTanque_223
+  - first:
+      213: -4384485873307972629
+    second: spriteTanque_224
+  - first:
+      213: -7522405586121896939
+    second: spriteTanque_225
+  - first:
+      213: -3033855627788393594
+    second: spriteTanque_226
+  - first:
+      213: -6493987135271856839
+    second: spriteTanque_227
+  - first:
+      213: -7968822349100796493
+    second: spriteTanque_228
+  - first:
+      213: 654470179936238271
+    second: spriteTanque_229
+  - first:
+      213: -8030655495135078562
+    second: spriteTanque_230
+  - first:
+      213: 6557786323729056428
+    second: spriteTanque_231
+  - first:
+      213: 7255740818971045736
+    second: spriteTanque_232
+  - first:
+      213: 8424729365585319851
+    second: spriteTanque_233
+  - first:
+      213: -6385364506999032418
+    second: spriteTanque_234
+  - first:
+      213: -8176204117953789909
+    second: spriteTanque_235
+  - first:
+      213: 2596513070188355805
+    second: spriteTanque_236
+  - first:
+      213: -6704017608180790556
+    second: spriteTanque_237
+  - first:
+      213: -4254612846039532620
+    second: spriteTanque_238
+  - first:
+      213: 5454640762761841135
+    second: spriteTanque_239
+  - first:
+      213: 2958461866453542073
+    second: spriteTanque_240
+  - first:
+      213: 2351050257268293
+    second: spriteTanque_241
+  - first:
+      213: 6757384565234960534
+    second: spriteTanque_242
+  - first:
+      213: -3616489705654288058
+    second: spriteTanque_243
+  - first:
+      213: 2585016033554388911
+    second: spriteTanque_244
+  - first:
+      213: -7670552203176068197
+    second: spriteTanque_245
+  - first:
+      213: -4645662960275475341
+    second: spriteTanque_246
+  - first:
+      213: -4312740918041580000
+    second: spriteTanque_247
+  - first:
+      213: -8016346892182942707
+    second: spriteTanque_248
+  - first:
+      213: 1325829418754313608
+    second: spriteTanque_249
+  - first:
+      213: 5990311534973458029
+    second: spriteTanque_250
+  - first:
+      213: -435843461093765803
+    second: spriteTanque_251
+  - first:
+      213: -6592177004074970787
+    second: spriteTanque_252
+  - first:
+      213: -4002115605145141376
+    second: spriteTanque_253
+  - first:
+      213: 8266555209406834176
+    second: spriteTanque_254
+  - first:
+      213: -1882552153535861655
+    second: spriteTanque_255
+  - first:
+      213: -5538165469141582697
+    second: spriteTanque_256
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 55
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: spriteTanque_0
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 987
+        width: 54
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93c6130385e01a6e0800000000000000
+      internalID: -1828164201807254471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_1
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 987
+        width: 54
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea64b833ae3ddc580800000000000000
+      internalID: -8805148693598878034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_2
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 991
+        width: 54
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4617f70a6afeaa1f0800000000000000
+      internalID: -1032749665591791260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_3
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 991
+        width: 54
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f162e4827e572c580800000000000000
+      internalID: -8808348285509163489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_4
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 991
+        width: 54
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81f5d8acad4cdbc20800000000000000
+      internalID: 3223949352247320344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_5
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 991
+        width: 54
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d51892a77451e7910800000000000000
+      internalID: 1836929094750142813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_6
+      rect:
+        serializedVersion: 2
+        x: 391
+        y: 991
+        width: 54
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f431aaf25d6620bc0800000000000000
+      internalID: -3818376468243016881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_7
+      rect:
+        serializedVersion: 2
+        x: 459
+        y: 991
+        width: 54
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8a624e4146902540800000000000000
+      internalID: 4981146395101784718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_8
+      rect:
+        serializedVersion: 2
+        x: 523
+        y: 987
+        width: 54
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be29629049532d070800000000000000
+      internalID: 8129619187282121451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_9
+      rect:
+        serializedVersion: 2
+        x: 587
+        y: 987
+        width: 54
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a3b4f096dd874080800000000000000
+      internalID: -9203231360813845595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_10
+      rect:
+        serializedVersion: 2
+        x: 655
+        y: 991
+        width: 54
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d76027f9bad5e3790800000000000000
+      internalID: -7548492933730531715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_11
+      rect:
+        serializedVersion: 2
+        x: 719
+        y: 991
+        width: 54
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bca3778407243910800000000000000
+      internalID: 1816119450143009970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_12
+      rect:
+        serializedVersion: 2
+        x: 779
+        y: 991
+        width: 54
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db16f507b903e9be0800000000000000
+      internalID: -1468682984312839747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_13
+      rect:
+        serializedVersion: 2
+        x: 843
+        y: 991
+        width: 54
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f2a9ad2d5a418520800000000000000
+      internalID: 2702523015457514228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_14
+      rect:
+        serializedVersion: 2
+        x: 907
+        y: 991
+        width: 54
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9a1be0331a06d100800000000000000
+      internalID: 132304316595378846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_15
+      rect:
+        serializedVersion: 2
+        x: 971
+        y: 991
+        width: 54
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0d0e0855604c9be0800000000000000
+      internalID: -1469228574416433905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_16
+      rect:
+        serializedVersion: 2
+        x: 1051
+        y: 87
+        width: 577
+        height: 961
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f96af5be7a80e9770800000000000000
+      internalID: 8619336254135183007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_17
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 919
+        width: 54
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: feb54857485361510800000000000000
+      internalID: 1519460767307684847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_18
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 919
+        width: 54
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3495d5f8856e86180800000000000000
+      internalID: -9121787777202169533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_19
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 927
+        width: 66
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30a6ffbf0221e6ae0800000000000000
+      internalID: -1554284888520168957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_20
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 927
+        width: 66
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 933aba694d7a9dcd0800000000000000
+      internalID: -2532808783916457159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_21
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 919
+        width: 54
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bda7746ceafaee2c0800000000000000
+      internalID: -4400386620708652325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_22
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 919
+        width: 54
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbaa152e148d41510800000000000000
+      internalID: 1519076751812176572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_23
+      rect:
+        serializedVersion: 2
+        x: 387
+        y: 927
+        width: 66
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c458733bf9f54f450800000000000000
+      internalID: 6121622933014545740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_24
+      rect:
+        serializedVersion: 2
+        x: 455
+        y: 927
+        width: 66
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 933277a56f05ce620800000000000000
+      internalID: 2804705686954910521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_25
+      rect:
+        serializedVersion: 2
+        x: 523
+        y: 919
+        width: 54
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 804a8128d9802caf0800000000000000
+      internalID: -377729946160159736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_26
+      rect:
+        serializedVersion: 2
+        x: 587
+        y: 919
+        width: 54
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16c05699d1a94a890800000000000000
+      internalID: -7447658431845692319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_27
+      rect:
+        serializedVersion: 2
+        x: 647
+        y: 927
+        width: 66
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1595179ff252ceb0800000000000000
+      internalID: -4701103803316464358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_28
+      rect:
+        serializedVersion: 2
+        x: 711
+        y: 927
+        width: 66
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19ef62f90fc230030800000000000000
+      internalID: 3459658350724578961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_29
+      rect:
+        serializedVersion: 2
+        x: 779
+        y: 919
+        width: 54
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da290afe64ee0a8b0800000000000000
+      internalID: -5142848786021707091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_30
+      rect:
+        serializedVersion: 2
+        x: 843
+        y: 919
+        width: 54
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 327b77a32f166e3d0800000000000000
+      internalID: -3177744794072402141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_31
+      rect:
+        serializedVersion: 2
+        x: 903
+        y: 927
+        width: 66
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc6083557c05f19d0800000000000000
+      internalID: -2801431626142710065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_32
+      rect:
+        serializedVersion: 2
+        x: 967
+        y: 927
+        width: 66
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ad321c7b58b3a970800000000000000
+      internalID: 8765052002856222115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_33
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 855
+        width: 54
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4956a3de61e887930800000000000000
+      internalID: 4141216086487623060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_34
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 855
+        width: 54
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7640e2e5c14753410800000000000000
+      internalID: 1456197719712203879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_35
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 859
+        width: 62
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a518dc26e3fb74b30800000000000000
+      internalID: 4271593046250717530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_36
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 859
+        width: 62
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63001e1040a01ebb0800000000000000
+      internalID: -4908631106529460170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_37
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 851
+        width: 54
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0f3b8a86aa56d170800000000000000
+      internalID: 8202843442637389580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_38
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 851
+        width: 54
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f1aea541131ade70800000000000000
+      internalID: 9140639358606287344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_39
+      rect:
+        serializedVersion: 2
+        x: 391
+        y: 859
+        width: 62
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f123fe32b7119ff0800000000000000
+      internalID: -31217668087143950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_40
+      rect:
+        serializedVersion: 2
+        x: 459
+        y: 859
+        width: 62
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 847397f6225d24750800000000000000
+      internalID: 6287822373638453064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_41
+      rect:
+        serializedVersion: 2
+        x: 523
+        y: 855
+        width: 54
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 612f525b730274550800000000000000
+      internalID: 6144915640204784150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_42
+      rect:
+        serializedVersion: 2
+        x: 587
+        y: 855
+        width: 54
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15f41280579f459b0800000000000000
+      internalID: -5092170997606297775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_43
+      rect:
+        serializedVersion: 2
+        x: 647
+        y: 859
+        width: 62
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48cf072c8b1db9ae0800000000000000
+      internalID: -1541407855977890684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_44
+      rect:
+        serializedVersion: 2
+        x: 711
+        y: 859
+        width: 62
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22256d43eecf84d40800000000000000
+      internalID: 5568979039262495266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_45
+      rect:
+        serializedVersion: 2
+        x: 779
+        y: 851
+        width: 54
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44841f541e39cd8c0800000000000000
+      internalID: -3973138175497254844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_46
+      rect:
+        serializedVersion: 2
+        x: 843
+        y: 851
+        width: 54
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f689eee37e4a22110800000000000000
+      internalID: 1234730560953161839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_47
+      rect:
+        serializedVersion: 2
+        x: 907
+        y: 859
+        width: 62
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4163b91f0ae97d7c0800000000000000
+      internalID: -4046591326083664364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_48
+      rect:
+        serializedVersion: 2
+        x: 971
+        y: 859
+        width: 62
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d031e68ee5fe8e100800000000000000
+      internalID: 137622979540292365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_49
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 787
+        width: 58
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc94816ee811e39c0800000000000000
+      internalID: -3945696918086596148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_50
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 787
+        width: 58
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c108fff9c8b6d8e40800000000000000
+      internalID: 5660298558398496796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_51
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 787
+        width: 62
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6545450896b2eaa80800000000000000
+      internalID: -8453771718403271594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_52
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 787
+        width: 62
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b91cb90fe0e585060800000000000000
+      internalID: 6942402243850912155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_53
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 787
+        width: 58
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cac80de6cd25301b0800000000000000
+      internalID: -5691614397360730964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_54
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 787
+        width: 58
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ccc6098c7374e8a0800000000000000
+      internalID: -6276765001935565631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_55
+      rect:
+        serializedVersion: 2
+        x: 391
+        y: 787
+        width: 62
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b326629007668f420800000000000000
+      internalID: 2663991810965529147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_56
+      rect:
+        serializedVersion: 2
+        x: 459
+        y: 787
+        width: 62
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc97cddee645105a0800000000000000
+      internalID: -6556866747060946481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_57
+      rect:
+        serializedVersion: 2
+        x: 523
+        y: 787
+        width: 58
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99223c7ea161ebc00800000000000000
+      internalID: 918195678843445913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_58
+      rect:
+        serializedVersion: 2
+        x: 587
+        y: 787
+        width: 58
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 829d227ec53bbfa00800000000000000
+      internalID: 791423371129837864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_59
+      rect:
+        serializedVersion: 2
+        x: 647
+        y: 787
+        width: 62
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 778558fb783170da0800000000000000
+      internalID: -5978788506556344201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_60
+      rect:
+        serializedVersion: 2
+        x: 711
+        y: 787
+        width: 62
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b724d9960e31d560800000000000000
+      internalID: 7336713466034792369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_61
+      rect:
+        serializedVersion: 2
+        x: 779
+        y: 787
+        width: 58
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d37e65f5cefb10f0800000000000000
+      internalID: -1145041554055990318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_62
+      rect:
+        serializedVersion: 2
+        x: 843
+        y: 787
+        width: 58
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa3fab5b5f6d4a7b0800000000000000
+      internalID: -5213806117783931985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_63
+      rect:
+        serializedVersion: 2
+        x: 907
+        y: 787
+        width: 62
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 571b5c374f9818290800000000000000
+      internalID: -7889873389169036939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_64
+      rect:
+        serializedVersion: 2
+        x: 971
+        y: 787
+        width: 62
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fef4852dadda5a90800000000000000
+      internalID: -7324298108236136718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_65
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 723
+        width: 54
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41961742f557be420800000000000000
+      internalID: 2660349056386165012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_66
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 723
+        width: 54
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 428d8e4283b3df1c0800000000000000
+      internalID: -4468350142958217180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_67
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 723
+        width: 62
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9096911c3adaa9b70800000000000000
+      internalID: 8906622131909519625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_68
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 723
+        width: 62
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04514b2011ab31bd0800000000000000
+      internalID: -2660578372623264448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_69
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 723
+        width: 54
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e64c5a4de60406fd0800000000000000
+      internalID: -2350808160729185170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_70
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 723
+        width: 54
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af2bb9e30eb2c53a0800000000000000
+      internalID: -6675412305546857734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_71
+      rect:
+        serializedVersion: 2
+        x: 391
+        y: 727
+        width: 62
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 990aa9b5afe0038f0800000000000000
+      internalID: -562933484979838823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_72
+      rect:
+        serializedVersion: 2
+        x: 459
+        y: 727
+        width: 62
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab8a6bff277e53c00800000000000000
+      internalID: 879863783323248826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_73
+      rect:
+        serializedVersion: 2
+        x: 523
+        y: 723
+        width: 54
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 192657a2ca04d23a0800000000000000
+      internalID: -6688618763384429935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_74
+      rect:
+        serializedVersion: 2
+        x: 587
+        y: 723
+        width: 54
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f639df44a2c1b1d0800000000000000
+      internalID: -3336671837934766345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_75
+      rect:
+        serializedVersion: 2
+        x: 647
+        y: 723
+        width: 62
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 947a2d100f22f11b0800000000000000
+      internalID: -5683785790500198583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_76
+      rect:
+        serializedVersion: 2
+        x: 711
+        y: 723
+        width: 62
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93b6f08af1e50b850800000000000000
+      internalID: 6390711361295313721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_77
+      rect:
+        serializedVersion: 2
+        x: 779
+        y: 723
+        width: 54
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81d5be51ec9c16e60800000000000000
+      internalID: 7953860303881198872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_78
+      rect:
+        serializedVersion: 2
+        x: 843
+        y: 723
+        width: 54
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1bddad810cf005b0800000000000000
+      internalID: -5404042469242447073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_79
+      rect:
+        serializedVersion: 2
+        x: 907
+        y: 727
+        width: 62
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a0e40b5d8ff7f230800000000000000
+      internalID: 3672685003726446754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_80
+      rect:
+        serializedVersion: 2
+        x: 971
+        y: 727
+        width: 62
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 163614207490b9a10800000000000000
+      internalID: 1917136266961445729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_81
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 659
+        width: 54
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 694c73138d3388160800000000000000
+      internalID: 7027924222143349910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_82
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 659
+        width: 54
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e22a4e4005d78f820800000000000000
+      internalID: 2952247338374308398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_83
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 659
+        width: 62
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5dffdb7ebb76c680800000000000000
+      internalID: -8735158369186218657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_84
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 659
+        width: 62
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 902e7e850c5374640800000000000000
+      internalID: 5064075406242996745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_85
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 655
+        width: 54
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a2dea93f36066b70800000000000000
+      internalID: 8891801382910087846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_86
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 655
+        width: 54
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5575ab814f67a64c0800000000000000
+      internalID: -4293488503985383595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_87
+      rect:
+        serializedVersion: 2
+        x: 391
+        y: 663
+        width: 62
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a279f792acd68ac90800000000000000
+      internalID: -7158350892658354390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_88
+      rect:
+        serializedVersion: 2
+        x: 459
+        y: 663
+        width: 62
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5cc05259ea79cde0800000000000000
+      internalID: -1312382673874793377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_89
+      rect:
+        serializedVersion: 2
+        x: 523
+        y: 659
+        width: 54
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdd9d0869667d73f0800000000000000
+      internalID: -901434155314864677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_90
+      rect:
+        serializedVersion: 2
+        x: 587
+        y: 659
+        width: 54
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b363f27f8734cd890800000000000000
+      internalID: -7431991098245958085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_91
+      rect:
+        serializedVersion: 2
+        x: 647
+        y: 659
+        width: 62
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b0beb59d733218c0800000000000000
+      internalID: -4030102102066941769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_92
+      rect:
+        serializedVersion: 2
+        x: 711
+        y: 659
+        width: 62
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b06a65066d9cef50800000000000000
+      internalID: 6912072589609951410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_93
+      rect:
+        serializedVersion: 2
+        x: 779
+        y: 655
+        width: 54
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d6f5395625a4b150800000000000000
+      internalID: 5887512197004130006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_94
+      rect:
+        serializedVersion: 2
+        x: 843
+        y: 655
+        width: 54
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7480ee59c0748e150800000000000000
+      internalID: 5902045431049619527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_95
+      rect:
+        serializedVersion: 2
+        x: 907
+        y: 663
+        width: 62
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 006529ea1abec3f90800000000000000
+      internalID: -6972439043425282560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_96
+      rect:
+        serializedVersion: 2
+        x: 971
+        y: 663
+        width: 62
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35f35b73b64403d30800000000000000
+      internalID: 4409099262482530131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_97
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 591
+        width: 54
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41b8b2d142b57c3b0800000000000000
+      internalID: -5492321009888687340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_98
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 591
+        width: 54
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2a63dc03c2a94bc0800000000000000
+      internalID: -3798325852092798419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_99
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 591
+        width: 62
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08ad6f25d51593240800000000000000
+      internalID: 4771934741441469056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_100
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 591
+        width: 62
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d765023280b700f40800000000000000
+      internalID: 5692685203875583613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_101
+      rect:
+        serializedVersion: 2
+        x: 259
+        y: 591
+        width: 54
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7d51a016c6519530800000000000000
+      internalID: 3859961764315749759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_102
+      rect:
+        serializedVersion: 2
+        x: 323
+        y: 591
+        width: 54
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e45f7ebc04f1b420800000000000000
+      internalID: 2644162791815992546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_103
+      rect:
+        serializedVersion: 2
+        x: 391
+        y: 595
+        width: 62
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 430afc0111cca72d0800000000000000
+      internalID: -3280085004917432268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_104
+      rect:
+        serializedVersion: 2
+        x: 459
+        y: 595
+        width: 62
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2005a197853b2950800000000000000
+      internalID: 6425288149754511404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_105
+      rect:
+        serializedVersion: 2
+        x: 523
+        y: 591
+        width: 54
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9325a62a188875400800000000000000
+      internalID: 312868789482574393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_106
+      rect:
+        serializedVersion: 2
+        x: 587
+        y: 591
+        width: 54
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a0a85b42094040b0800000000000000
+      internalID: -5746512850321891167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_107
+      rect:
+        serializedVersion: 2
+        x: 647
+        y: 591
+        width: 62
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2789f3999cc8ee4c0800000000000000
+      internalID: -4256309800331143054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_108
+      rect:
+        serializedVersion: 2
+        x: 711
+        y: 591
+        width: 62
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85e106b4b256eb8d0800000000000000
+      internalID: -2828712279319503272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_109
+      rect:
+        serializedVersion: 2
+        x: 775
+        y: 591
+        width: 54
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec6054b2da5484930800000000000000
+      internalID: 4127625668542662350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_110
+      rect:
+        serializedVersion: 2
+        x: 839
+        y: 591
+        width: 54
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a79a70335865db80800000000000000
+      internalID: -8370669625893283930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_111
+      rect:
+        serializedVersion: 2
+        x: 907
+        y: 595
+        width: 62
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29f2a5a32c5132ca0800000000000000
+      internalID: -6042962351054245998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_112
+      rect:
+        serializedVersion: 2
+        x: 971
+        y: 595
+        width: 62
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36abe585fb5b66800800000000000000
+      internalID: 605371033353894499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_113
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 527
+        width: 54
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 073790a576fd1b430800000000000000
+      internalID: 3797061595835233136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_114
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 527
+        width: 54
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58f464354f2707de0800000000000000
+      internalID: -1337442695634333819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_115
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 531
+        width: 62
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6442da64281ba84b0800000000000000
+      internalID: -5437338427006835642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_116
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 531
+        width: 62
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4964d64629cc90980800000000000000
+      internalID: -8572095486600853868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_117
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 527
+        width: 54
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5462b87279aff9730800000000000000
+      internalID: 4008197720493467205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_118
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 527
+        width: 54
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa35c00bdc0df9610800000000000000
+      internalID: 1630251171971879850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_119
+      rect:
+        serializedVersion: 2
+        x: 387
+        y: 531
+        width: 62
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 932e435517b66c060800000000000000
+      internalID: 6973379207534797369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_120
+      rect:
+        serializedVersion: 2
+        x: 455
+        y: 531
+        width: 62
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26d1f1630663bed10800000000000000
+      internalID: 2155876633479683426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_121
+      rect:
+        serializedVersion: 2
+        x: 523
+        y: 527
+        width: 54
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01f4a7f0b75517630800000000000000
+      internalID: 3923010737445424912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_122
+      rect:
+        serializedVersion: 2
+        x: 587
+        y: 527
+        width: 54
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 554d106d43d8a90f0800000000000000
+      internalID: -1109419100125146027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_123
+      rect:
+        serializedVersion: 2
+        x: 647
+        y: 531
+        width: 62
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2f086903f14f7290800000000000000
+      internalID: -7890515510039146708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_124
+      rect:
+        serializedVersion: 2
+        x: 711
+        y: 531
+        width: 62
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fdfc122d7f8c8820800000000000000
+      internalID: 2921868025862618609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_125
+      rect:
+        serializedVersion: 2
+        x: 779
+        y: 527
+        width: 54
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 230c3338b9a83ef40800000000000000
+      internalID: 5756597149235396658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_126
+      rect:
+        serializedVersion: 2
+        x: 843
+        y: 527
+        width: 54
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a024846a49b22e20800000000000000
+      internalID: 3324423204117946528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_127
+      rect:
+        serializedVersion: 2
+        x: 903
+        y: 531
+        width: 62
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36e3e2599515c72e0800000000000000
+      internalID: -2126735478828941725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_128
+      rect:
+        serializedVersion: 2
+        x: 967
+        y: 531
+        width: 62
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccf0bcd4feb35dcc0800000000000000
+      internalID: -3686974820944506932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_129
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 463
+        width: 54
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 683f93ea093da6e50800000000000000
+      internalID: 6803482805448340358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_130
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 463
+        width: 54
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8512c737ea6354fe0800000000000000
+      internalID: -1205497202362015400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_131
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 467
+        width: 54
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d4aad2a673538310800000000000000
+      internalID: 1406059277673211091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_132
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 467
+        width: 54
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e5822ee3c6409d10800000000000000
+      internalID: 2130280431074051553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_133
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 467
+        width: 54
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54fb281d006786a10800000000000000
+      internalID: 1902900588451118917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_134
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 467
+        width: 54
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0db84868147e24fc0800000000000000
+      internalID: -3511990490779841584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_135
+      rect:
+        serializedVersion: 2
+        x: 391
+        y: 467
+        width: 54
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e8e0bba0cf596880800000000000000
+      internalID: -8617251130877876000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_136
+      rect:
+        serializedVersion: 2
+        x: 459
+        y: 467
+        width: 54
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de9eecc96bb2e80e0800000000000000
+      internalID: -2265825499205932563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_137
+      rect:
+        serializedVersion: 2
+        x: 523
+        y: 463
+        width: 54
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a2aca3401695eae0800000000000000
+      internalID: -1520644302568643928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_138
+      rect:
+        serializedVersion: 2
+        x: 587
+        y: 463
+        width: 54
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f42006b4b401f7290800000000000000
+      internalID: -7890570106556644785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_139
+      rect:
+        serializedVersion: 2
+        x: 655
+        y: 467
+        width: 54
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d7eeb10a92df19c0800000000000000
+      internalID: -3954210388911921191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_140
+      rect:
+        serializedVersion: 2
+        x: 719
+        y: 467
+        width: 54
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72949b52f334578b0800000000000000
+      internalID: -5155140259960764121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_141
+      rect:
+        serializedVersion: 2
+        x: 779
+        y: 467
+        width: 54
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc35369f6ab349a30800000000000000
+      internalID: 4221064339087643599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_142
+      rect:
+        serializedVersion: 2
+        x: 843
+        y: 467
+        width: 54
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31046f781853ff610800000000000000
+      internalID: 1657102018343747603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_143
+      rect:
+        serializedVersion: 2
+        x: 907
+        y: 467
+        width: 54
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df097828eab1189c0800000000000000
+      internalID: -3926826963762179843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_144
+      rect:
+        serializedVersion: 2
+        x: 971
+        y: 467
+        width: 54
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74bb439089a899d80800000000000000
+      internalID: -8243405257330869433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_145
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 395
+        width: 54
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7c3565d6cfeb3d30800000000000000
+      internalID: 4412383897202277501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_146
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 395
+        width: 54
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e67703237a42d150800000000000000
+      internalID: 5895856720550786792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_147
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 403
+        width: 66
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c83c601ccf5d7e750800000000000000
+      internalID: 6334266682466812812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_148
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 403
+        width: 66
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 608d69832675e6690800000000000000
+      internalID: -7607046641214367738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_149
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 395
+        width: 54
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d23ccea2ae2a58240800000000000000
+      internalID: 4793416505031967533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_150
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 395
+        width: 54
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d580e3fc6ed8c3510800000000000000
+      internalID: 1530253995858069597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_151
+      rect:
+        serializedVersion: 2
+        x: 387
+        y: 403
+        width: 66
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2be419866ee97030800000000000000
+      internalID: 3493085110156454698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_152
+      rect:
+        serializedVersion: 2
+        x: 455
+        y: 403
+        width: 66
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91251b73636aa5ec0800000000000000
+      internalID: -3577364202199625191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_153
+      rect:
+        serializedVersion: 2
+        x: 523
+        y: 395
+        width: 54
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44d0571125b48efd0800000000000000
+      internalID: -2312515592802464444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_154
+      rect:
+        serializedVersion: 2
+        x: 587
+        y: 395
+        width: 54
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 200b1bc04ee3ce970800000000000000
+      internalID: 8785466122279432194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_155
+      rect:
+        serializedVersion: 2
+        x: 647
+        y: 403
+        width: 66
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b500ba2e92a82960800000000000000
+      internalID: 7577485173255570866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_156
+      rect:
+        serializedVersion: 2
+        x: 711
+        y: 403
+        width: 66
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc5fea5c36c15a3a0800000000000000
+      internalID: -6654881659526122035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_157
+      rect:
+        serializedVersion: 2
+        x: 779
+        y: 395
+        width: 54
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48a879911d4d66390800000000000000
+      internalID: -7825333307967042940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_158
+      rect:
+        serializedVersion: 2
+        x: 843
+        y: 395
+        width: 54
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 768e6b511ac3b97e0800000000000000
+      internalID: -1757744567006336921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_159
+      rect:
+        serializedVersion: 2
+        x: 903
+        y: 403
+        width: 66
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efee33b84cb9fcb00800000000000000
+      internalID: 851070123047644926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_160
+      rect:
+        serializedVersion: 2
+        x: 967
+        y: 403
+        width: 66
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2240bed60c1c6d30800000000000000
+      internalID: 4425943349629829677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_161
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 331
+        width: 54
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ecf74ef233db00a0800000000000000
+      internalID: -6914200586929308442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_162
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 331
+        width: 54
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f8931145f6f92a80800000000000000
+      internalID: -8490984089211135759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_163
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 335
+        width: 62
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83ef5728580030e70800000000000000
+      internalID: 9080101847128473144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_164
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 335
+        width: 62
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efd3a2be3b16c70a0800000000000000
+      internalID: -6882518705156506114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_165
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 327
+        width: 54
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a90c6fbc8f463a080800000000000000
+      internalID: -9177380595914325862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_166
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 327
+        width: 54
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1bf3aabebbfcb930800000000000000
+      internalID: 4160476952377162526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_167
+      rect:
+        serializedVersion: 2
+        x: 391
+        y: 335
+        width: 62
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3986c7b89b2768690800000000000000
+      internalID: -7600261179906430829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_168
+      rect:
+        serializedVersion: 2
+        x: 459
+        y: 335
+        width: 62
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68f00e23f0242b8a0800000000000000
+      internalID: -6290893096437674106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_169
+      rect:
+        serializedVersion: 2
+        x: 523
+        y: 331
+        width: 54
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aacce0f10f1da1a30800000000000000
+      internalID: 4186889632837717162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_170
+      rect:
+        serializedVersion: 2
+        x: 587
+        y: 331
+        width: 54
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4f8a744459f3d940800000000000000
+      internalID: 5319869725176139594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_171
+      rect:
+        serializedVersion: 2
+        x: 647
+        y: 335
+        width: 62
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b12d46ef4c748c4d0800000000000000
+      internalID: -3114160230919515621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_172
+      rect:
+        serializedVersion: 2
+        x: 711
+        y: 335
+        width: 62
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c4112be9c0b4dad0800000000000000
+      internalID: -2678321497098873664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_173
+      rect:
+        serializedVersion: 2
+        x: 779
+        y: 327
+        width: 54
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47d13b4627fb0dbb0800000000000000
+      internalID: -4913216695424574092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_174
+      rect:
+        serializedVersion: 2
+        x: 843
+        y: 327
+        width: 54
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f87d724b3a3127970800000000000000
+      internalID: 8751078619757401999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_175
+      rect:
+        serializedVersion: 2
+        x: 907
+        y: 335
+        width: 62
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e54590b2ccc4b5c0800000000000000
+      internalID: -4200507415871535640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_176
+      rect:
+        serializedVersion: 2
+        x: 971
+        y: 335
+        width: 62
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80d386f115c184ea0800000000000000
+      internalID: -5888425378042069752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_177
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 263
+        width: 58
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54d6722250854ad30800000000000000
+      internalID: 4441771911565241669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_178
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 263
+        width: 58
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 465374f1cfe29fed0800000000000000
+      internalID: -2379819267697199772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_179
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 263
+        width: 62
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72933576e48d38410800000000000000
+      internalID: 1478262933960210727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_180
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 263
+        width: 62
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d5bdb4ab1147ff10800000000000000
+      internalID: 2303381321407116757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_181
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 263
+        width: 58
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ed614f9c474b7bb0800000000000000
+      internalID: -4937274172066664992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_182
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 263
+        width: 58
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a30421dc882f7ed80800000000000000
+      internalID: -8221335925371551686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_183
+      rect:
+        serializedVersion: 2
+        x: 391
+        y: 263
+        width: 62
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e64ff12236f6fde10800000000000000
+      internalID: 2224619212509279342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_184
+      rect:
+        serializedVersion: 2
+        x: 459
+        y: 263
+        width: 62
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7be4b6c0511a42790800000000000000
+      internalID: -7555737163046105417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_185
+      rect:
+        serializedVersion: 2
+        x: 523
+        y: 263
+        width: 58
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d002d7b335cf7e7e0800000000000000
+      internalID: -1736141696917495795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_186
+      rect:
+        serializedVersion: 2
+        x: 587
+        y: 263
+        width: 58
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90c93b0fd83968a50800000000000000
+      internalID: 6523063348130716681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_187
+      rect:
+        serializedVersion: 2
+        x: 647
+        y: 263
+        width: 62
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21c05efc3800af7b0800000000000000
+      internalID: -5189835054462465006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_188
+      rect:
+        serializedVersion: 2
+        x: 711
+        y: 263
+        width: 62
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ded5f4f22c5fb0310800000000000000
+      internalID: 1372460725830639085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_189
+      rect:
+        serializedVersion: 2
+        x: 779
+        y: 263
+        width: 58
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4d0b562be7fd7cd0800000000000000
+      internalID: -2558616423943697077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_190
+      rect:
+        serializedVersion: 2
+        x: 843
+        y: 263
+        width: 58
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea03ba7180f926f30800000000000000
+      internalID: 4567387829212754094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_191
+      rect:
+        serializedVersion: 2
+        x: 907
+        y: 263
+        width: 62
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03009ce8aec2295e0800000000000000
+      internalID: -1904410306494791632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_192
+      rect:
+        serializedVersion: 2
+        x: 971
+        y: 263
+        width: 62
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86bb01eeb884001f0800000000000000
+      internalID: -1080784144737191064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_193
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 199
+        width: 54
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da0337a4faec825e0800000000000000
+      internalID: -1934068787691966291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_194
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 199
+        width: 54
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f598be8e7b9f94020800000000000000
+      internalID: 2326665250795653471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_195
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 199
+        width: 62
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cb6bbf2a1e3da7e0800000000000000
+      internalID: -1752676397786371128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_196
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 199
+        width: 62
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a09715ff21c483820800000000000000
+      internalID: 2898150004689565962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_197
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 199
+        width: 54
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 180ab44bb5310c770800000000000000
+      internalID: 8628918170629677185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_198
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 199
+        width: 54
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cab3e71c8afbd490800000000000000
+      internalID: -7720301656593417536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_199
+      rect:
+        serializedVersion: 2
+        x: 391
+        y: 203
+        width: 62
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00ff783b762900dd0800000000000000
+      internalID: -2521854817236156672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_200
+      rect:
+        serializedVersion: 2
+        x: 459
+        y: 203
+        width: 62
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82234b3fc6d61d570800000000000000
+      internalID: 8489687087282663976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_201
+      rect:
+        serializedVersion: 2
+        x: 523
+        y: 199
+        width: 54
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2af912ff0f5440d10800000000000000
+      internalID: 2090873028381613986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_202
+      rect:
+        serializedVersion: 2
+        x: 587
+        y: 199
+        width: 54
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98cc4bb66e87d16c0800000000000000
+      internalID: -4171044748830389111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_203
+      rect:
+        serializedVersion: 2
+        x: 647
+        y: 199
+        width: 62
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52d9d754e38167570800000000000000
+      internalID: 8463979205422325029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_204
+      rect:
+        serializedVersion: 2
+        x: 711
+        y: 199
+        width: 62
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fda3ddf56f463c600800000000000000
+      internalID: 487344194019211999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_205
+      rect:
+        serializedVersion: 2
+        x: 779
+        y: 199
+        width: 54
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f624331784a03500800000000000000
+      internalID: 373979669121476336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_206
+      rect:
+        serializedVersion: 2
+        x: 843
+        y: 199
+        width: 54
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3c825333e8a312b0800000000000000
+      internalID: -5614958616628786116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_207
+      rect:
+        serializedVersion: 2
+        x: 907
+        y: 203
+        width: 62
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e55ccbe3fba10fd40800000000000000
+      internalID: 5616018144024642910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_208
+      rect:
+        serializedVersion: 2
+        x: 971
+        y: 203
+        width: 62
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fb16dc6576eff110800000000000000
+      internalID: 1297008609717525491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_209
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 135
+        width: 54
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bb599ff56aacc6e0800000000000000
+      internalID: -1815889194680493134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_210
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 135
+        width: 54
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17a39ed9f370d9ae0800000000000000
+      internalID: -1541067527677199759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_211
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 135
+        width: 62
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bc921398107467f0800000000000000
+      internalID: -620247597821289296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_212
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 135
+        width: 62
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e07bb4556ee34f790800000000000000
+      internalID: -7497298320670607602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_213
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 131
+        width: 54
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 718f3e3e24c28e120800000000000000
+      internalID: 2443251463651325975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_214
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 131
+        width: 54
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6b9f765fed842d30800000000000000
+      internalID: 4405802394563091307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_215
+      rect:
+        serializedVersion: 2
+        x: 391
+        y: 139
+        width: 62
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0b4772c25a6c1510800000000000000
+      internalID: 1521207677826845453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_216
+      rect:
+        serializedVersion: 2
+        x: 459
+        y: 139
+        width: 62
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cb0ce5cca0d57110800000000000000
+      internalID: 1258141111393455042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_217
+      rect:
+        serializedVersion: 2
+        x: 523
+        y: 135
+        width: 54
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c71887e0ad24b2d0800000000000000
+      internalID: -3263933660834293818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_218
+      rect:
+        serializedVersion: 2
+        x: 587
+        y: 135
+        width: 54
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3e0ddf36af8bcd90800000000000000
+      internalID: -7076404445283807686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_219
+      rect:
+        serializedVersion: 2
+        x: 647
+        y: 135
+        width: 62
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54a1fbf73867d8330800000000000000
+      internalID: 3714755574806551109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_220
+      rect:
+        serializedVersion: 2
+        x: 711
+        y: 135
+        width: 62
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7fbbe0805d0d0520800000000000000
+      internalID: 2669804793512050556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_221
+      rect:
+        serializedVersion: 2
+        x: 779
+        y: 131
+        width: 54
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95fb7a925f7444560800000000000000
+      internalID: 7297036414538465113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_222
+      rect:
+        serializedVersion: 2
+        x: 843
+        y: 131
+        width: 54
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e2925153ae6b7580800000000000000
+      internalID: -8828340996806634775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_223
+      rect:
+        serializedVersion: 2
+        x: 907
+        y: 139
+        width: 62
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b0368164e5de3700800000000000000
+      internalID: 522089783687000247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_224
+      rect:
+        serializedVersion: 2
+        x: 971
+        y: 139
+        width: 62
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: beb82c6045d2723c0800000000000000
+      internalID: -4384485873307972629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_225
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 67
+        width: 54
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51c4ace89fb0b9790800000000000000
+      internalID: -7522405586121896939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_226
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 67
+        width: 54
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6836add616495e5d0800000000000000
+      internalID: -3033855627788393594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_227
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 67
+        width: 62
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9351a2a6b19b0e5a0800000000000000
+      internalID: -6493987135271856839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_228
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 67
+        width: 62
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b537ab4b4e096190800000000000000
+      internalID: -7968822349100796493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_229
+      rect:
+        serializedVersion: 2
+        x: 259
+        y: 67
+        width: 54
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fba7f2f3925251900800000000000000
+      internalID: 654470179936238271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_230
+      rect:
+        serializedVersion: 2
+        x: 323
+        y: 67
+        width: 54
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e575fea10616d8090800000000000000
+      internalID: -8030655495135078562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_231
+      rect:
+        serializedVersion: 2
+        x: 391
+        y: 71
+        width: 62
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca209c2baefe10b50800000000000000
+      internalID: 6557786323729056428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_232
+      rect:
+        serializedVersion: 2
+        x: 459
+        y: 71
+        width: 62
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86f221115d191b460800000000000000
+      internalID: 7255740818971045736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_233
+      rect:
+        serializedVersion: 2
+        x: 523
+        y: 67
+        width: 54
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba7d38cc8b6aae470800000000000000
+      internalID: 8424729365585319851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_234
+      rect:
+        serializedVersion: 2
+        x: 587
+        y: 67
+        width: 54
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e957feedfc0a267a0800000000000000
+      internalID: -6385364506999032418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_235
+      rect:
+        serializedVersion: 2
+        x: 647
+        y: 67
+        width: 62
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2047429ca9488e80800000000000000
+      internalID: -8176204117953789909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_236
+      rect:
+        serializedVersion: 2
+        x: 711
+        y: 67
+        width: 62
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd06c3361eaa80420800000000000000
+      internalID: 2596513070188355805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_237
+      rect:
+        serializedVersion: 2
+        x: 775
+        y: 67
+        width: 54
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ea8b68318b86f2a0800000000000000
+      internalID: -6704017608180790556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_238
+      rect:
+        serializedVersion: 2
+        x: 839
+        y: 67
+        width: 54
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bbfffe882494f4c0800000000000000
+      internalID: -4254612846039532620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_239
+      rect:
+        serializedVersion: 2
+        x: 907
+        y: 71
+        width: 62
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe909c1bfd6c2bb40800000000000000
+      internalID: 5454640762761841135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_240
+      rect:
+        serializedVersion: 2
+        x: 971
+        y: 71
+        width: 62
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b4a08794619e0920800000000000000
+      internalID: 2958461866453542073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_241
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 3
+        width: 54
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54efe6b844a580000800000000000000
+      internalID: 2351050257268293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_242
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 3
+        width: 54
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 698898db57d07cd50800000000000000
+      internalID: 6757384565234960534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_243
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 7
+        width: 62
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6418e9016c5afcdc0800000000000000
+      internalID: -3616489705654288058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_244
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 7
+        width: 62
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa7d2b2f262dfd320800000000000000
+      internalID: 2585016033554388911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_245
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 3
+        width: 54
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9bb99a5969bc8590800000000000000
+      internalID: -7670552203176068197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_246
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 3
+        width: 54
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3743792c62a478fb0800000000000000
+      internalID: -4645662960275475341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_247
+      rect:
+        serializedVersion: 2
+        x: 387
+        y: 7
+        width: 62
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02ee6d32cf01624c0800000000000000
+      internalID: -4312740918041580000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_248
+      rect:
+        serializedVersion: 2
+        x: 455
+        y: 7
+        width: 62
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0c012759f630c090800000000000000
+      internalID: -8016346892182942707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_249
+      rect:
+        serializedVersion: 2
+        x: 523
+        y: 3
+        width: 54
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88d0d91f4da466210800000000000000
+      internalID: 1325829418754313608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_250
+      rect:
+        serializedVersion: 2
+        x: 587
+        y: 3
+        width: 54
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6694006a9cd12350800000000000000
+      internalID: 5990311534973458029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_251
+      rect:
+        serializedVersion: 2
+        x: 647
+        y: 7
+        width: 62
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55d44db6ea293f9f0800000000000000
+      internalID: -435843461093765803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_252
+      rect:
+        serializedVersion: 2
+        x: 711
+        y: 7
+        width: 62
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d51dc9f01f1e384a0800000000000000
+      internalID: -6592177004074970787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_253
+      rect:
+        serializedVersion: 2
+        x: 779
+        y: 3
+        width: 54
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08fb64daf01a578c0800000000000000
+      internalID: -4002115605145141376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_254
+      rect:
+        serializedVersion: 2
+        x: 843
+        y: 3
+        width: 54
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00669d43a24b8b270800000000000000
+      internalID: 8266555209406834176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_255
+      rect:
+        serializedVersion: 2
+        x: 903
+        y: 7
+        width: 62
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96c29516ac4dfd5e0800000000000000
+      internalID: -1882552153535861655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spriteTanque_256
+      rect:
+        serializedVersion: 2
+        x: 967
+        y: 7
+        width: 62
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79c3b7829db7423b0800000000000000
+      internalID: -5538165469141582697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      spriteTanque_0: -1828164201807254471
+      spriteTanque_1: -8805148693598878034
+      spriteTanque_10: -7548492933730531715
+      spriteTanque_100: 5692685203875583613
+      spriteTanque_101: 3859961764315749759
+      spriteTanque_102: 2644162791815992546
+      spriteTanque_103: -3280085004917432268
+      spriteTanque_104: 6425288149754511404
+      spriteTanque_105: 312868789482574393
+      spriteTanque_106: -5746512850321891167
+      spriteTanque_107: -4256309800331143054
+      spriteTanque_108: -2828712279319503272
+      spriteTanque_109: 4127625668542662350
+      spriteTanque_11: 1816119450143009970
+      spriteTanque_110: -8370669625893283930
+      spriteTanque_111: -6042962351054245998
+      spriteTanque_112: 605371033353894499
+      spriteTanque_113: 3797061595835233136
+      spriteTanque_114: -1337442695634333819
+      spriteTanque_115: -5437338427006835642
+      spriteTanque_116: -8572095486600853868
+      spriteTanque_117: 4008197720493467205
+      spriteTanque_118: 1630251171971879850
+      spriteTanque_119: 6973379207534797369
+      spriteTanque_12: -1468682984312839747
+      spriteTanque_120: 2155876633479683426
+      spriteTanque_121: 3923010737445424912
+      spriteTanque_122: -1109419100125146027
+      spriteTanque_123: -7890515510039146708
+      spriteTanque_124: 2921868025862618609
+      spriteTanque_125: 5756597149235396658
+      spriteTanque_126: 3324423204117946528
+      spriteTanque_127: -2126735478828941725
+      spriteTanque_128: -3686974820944506932
+      spriteTanque_129: 6803482805448340358
+      spriteTanque_13: 2702523015457514228
+      spriteTanque_130: -1205497202362015400
+      spriteTanque_131: 1406059277673211091
+      spriteTanque_132: 2130280431074051553
+      spriteTanque_133: 1902900588451118917
+      spriteTanque_134: -3511990490779841584
+      spriteTanque_135: -8617251130877876000
+      spriteTanque_136: -2265825499205932563
+      spriteTanque_137: -1520644302568643928
+      spriteTanque_138: -7890570106556644785
+      spriteTanque_139: -3954210388911921191
+      spriteTanque_14: 132304316595378846
+      spriteTanque_140: -5155140259960764121
+      spriteTanque_141: 4221064339087643599
+      spriteTanque_142: 1657102018343747603
+      spriteTanque_143: -3926826963762179843
+      spriteTanque_144: -8243405257330869433
+      spriteTanque_145: 4412383897202277501
+      spriteTanque_146: 5895856720550786792
+      spriteTanque_147: 6334266682466812812
+      spriteTanque_148: -7607046641214367738
+      spriteTanque_149: 4793416505031967533
+      spriteTanque_15: -1469228574416433905
+      spriteTanque_150: 1530253995858069597
+      spriteTanque_151: 3493085110156454698
+      spriteTanque_152: -3577364202199625191
+      spriteTanque_153: -2312515592802464444
+      spriteTanque_154: 8785466122279432194
+      spriteTanque_155: 7577485173255570866
+      spriteTanque_156: -6654881659526122035
+      spriteTanque_157: -7825333307967042940
+      spriteTanque_158: -1757744567006336921
+      spriteTanque_159: 851070123047644926
+      spriteTanque_16: 8619336254135183007
+      spriteTanque_160: 4425943349629829677
+      spriteTanque_161: -6914200586929308442
+      spriteTanque_162: -8490984089211135759
+      spriteTanque_163: 9080101847128473144
+      spriteTanque_164: -6882518705156506114
+      spriteTanque_165: -9177380595914325862
+      spriteTanque_166: 4160476952377162526
+      spriteTanque_167: -7600261179906430829
+      spriteTanque_168: -6290893096437674106
+      spriteTanque_169: 4186889632837717162
+      spriteTanque_17: 1519460767307684847
+      spriteTanque_170: 5319869725176139594
+      spriteTanque_171: -3114160230919515621
+      spriteTanque_172: -2678321497098873664
+      spriteTanque_173: -4913216695424574092
+      spriteTanque_174: 8751078619757401999
+      spriteTanque_175: -4200507415871535640
+      spriteTanque_176: -5888425378042069752
+      spriteTanque_177: 4441771911565241669
+      spriteTanque_178: -2379819267697199772
+      spriteTanque_179: 1478262933960210727
+      spriteTanque_18: -9121787777202169533
+      spriteTanque_180: 2303381321407116757
+      spriteTanque_181: -4937274172066664992
+      spriteTanque_182: -8221335925371551686
+      spriteTanque_183: 2224619212509279342
+      spriteTanque_184: -7555737163046105417
+      spriteTanque_185: -1736141696917495795
+      spriteTanque_186: 6523063348130716681
+      spriteTanque_187: -5189835054462465006
+      spriteTanque_188: 1372460725830639085
+      spriteTanque_189: -2558616423943697077
+      spriteTanque_19: -1554284888520168957
+      spriteTanque_190: 4567387829212754094
+      spriteTanque_191: -1904410306494791632
+      spriteTanque_192: -1080784144737191064
+      spriteTanque_193: -1934068787691966291
+      spriteTanque_194: 2326665250795653471
+      spriteTanque_195: -1752676397786371128
+      spriteTanque_196: 2898150004689565962
+      spriteTanque_197: 8628918170629677185
+      spriteTanque_198: -7720301656593417536
+      spriteTanque_199: -2521854817236156672
+      spriteTanque_2: -1032749665591791260
+      spriteTanque_20: -2532808783916457159
+      spriteTanque_200: 8489687087282663976
+      spriteTanque_201: 2090873028381613986
+      spriteTanque_202: -4171044748830389111
+      spriteTanque_203: 8463979205422325029
+      spriteTanque_204: 487344194019211999
+      spriteTanque_205: 373979669121476336
+      spriteTanque_206: -5614958616628786116
+      spriteTanque_207: 5616018144024642910
+      spriteTanque_208: 1297008609717525491
+      spriteTanque_209: -1815889194680493134
+      spriteTanque_21: -4400386620708652325
+      spriteTanque_210: -1541067527677199759
+      spriteTanque_211: -620247597821289296
+      spriteTanque_212: -7497298320670607602
+      spriteTanque_213: 2443251463651325975
+      spriteTanque_214: 4405802394563091307
+      spriteTanque_215: 1521207677826845453
+      spriteTanque_216: 1258141111393455042
+      spriteTanque_217: -3263933660834293818
+      spriteTanque_218: -7076404445283807686
+      spriteTanque_219: 3714755574806551109
+      spriteTanque_22: 1519076751812176572
+      spriteTanque_220: 2669804793512050556
+      spriteTanque_221: 7297036414538465113
+      spriteTanque_222: -8828340996806634775
+      spriteTanque_223: 522089783687000247
+      spriteTanque_224: -4384485873307972629
+      spriteTanque_225: -7522405586121896939
+      spriteTanque_226: -3033855627788393594
+      spriteTanque_227: -6493987135271856839
+      spriteTanque_228: -7968822349100796493
+      spriteTanque_229: 654470179936238271
+      spriteTanque_23: 6121622933014545740
+      spriteTanque_230: -8030655495135078562
+      spriteTanque_231: 6557786323729056428
+      spriteTanque_232: 7255740818971045736
+      spriteTanque_233: 8424729365585319851
+      spriteTanque_234: -6385364506999032418
+      spriteTanque_235: -8176204117953789909
+      spriteTanque_236: 2596513070188355805
+      spriteTanque_237: -6704017608180790556
+      spriteTanque_238: -4254612846039532620
+      spriteTanque_239: 5454640762761841135
+      spriteTanque_24: 2804705686954910521
+      spriteTanque_240: 2958461866453542073
+      spriteTanque_241: 2351050257268293
+      spriteTanque_242: 6757384565234960534
+      spriteTanque_243: -3616489705654288058
+      spriteTanque_244: 2585016033554388911
+      spriteTanque_245: -7670552203176068197
+      spriteTanque_246: -4645662960275475341
+      spriteTanque_247: -4312740918041580000
+      spriteTanque_248: -8016346892182942707
+      spriteTanque_249: 1325829418754313608
+      spriteTanque_25: -377729946160159736
+      spriteTanque_250: 5990311534973458029
+      spriteTanque_251: -435843461093765803
+      spriteTanque_252: -6592177004074970787
+      spriteTanque_253: -4002115605145141376
+      spriteTanque_254: 8266555209406834176
+      spriteTanque_255: -1882552153535861655
+      spriteTanque_256: -5538165469141582697
+      spriteTanque_26: -7447658431845692319
+      spriteTanque_27: -4701103803316464358
+      spriteTanque_28: 3459658350724578961
+      spriteTanque_29: -5142848786021707091
+      spriteTanque_3: -8808348285509163489
+      spriteTanque_30: -3177744794072402141
+      spriteTanque_31: -2801431626142710065
+      spriteTanque_32: 8765052002856222115
+      spriteTanque_33: 4141216086487623060
+      spriteTanque_34: 1456197719712203879
+      spriteTanque_35: 4271593046250717530
+      spriteTanque_36: -4908631106529460170
+      spriteTanque_37: 8202843442637389580
+      spriteTanque_38: 9140639358606287344
+      spriteTanque_39: -31217668087143950
+      spriteTanque_4: 3223949352247320344
+      spriteTanque_40: 6287822373638453064
+      spriteTanque_41: 6144915640204784150
+      spriteTanque_42: -5092170997606297775
+      spriteTanque_43: -1541407855977890684
+      spriteTanque_44: 5568979039262495266
+      spriteTanque_45: -3973138175497254844
+      spriteTanque_46: 1234730560953161839
+      spriteTanque_47: -4046591326083664364
+      spriteTanque_48: 137622979540292365
+      spriteTanque_49: -3945696918086596148
+      spriteTanque_5: 1836929094750142813
+      spriteTanque_50: 5660298558398496796
+      spriteTanque_51: -8453771718403271594
+      spriteTanque_52: 6942402243850912155
+      spriteTanque_53: -5691614397360730964
+      spriteTanque_54: -6276765001935565631
+      spriteTanque_55: 2663991810965529147
+      spriteTanque_56: -6556866747060946481
+      spriteTanque_57: 918195678843445913
+      spriteTanque_58: 791423371129837864
+      spriteTanque_59: -5978788506556344201
+      spriteTanque_6: -3818376468243016881
+      spriteTanque_60: 7336713466034792369
+      spriteTanque_61: -1145041554055990318
+      spriteTanque_62: -5213806117783931985
+      spriteTanque_63: -7889873389169036939
+      spriteTanque_64: -7324298108236136718
+      spriteTanque_65: 2660349056386165012
+      spriteTanque_66: -4468350142958217180
+      spriteTanque_67: 8906622131909519625
+      spriteTanque_68: -2660578372623264448
+      spriteTanque_69: -2350808160729185170
+      spriteTanque_7: 4981146395101784718
+      spriteTanque_70: -6675412305546857734
+      spriteTanque_71: -562933484979838823
+      spriteTanque_72: 879863783323248826
+      spriteTanque_73: -6688618763384429935
+      spriteTanque_74: -3336671837934766345
+      spriteTanque_75: -5683785790500198583
+      spriteTanque_76: 6390711361295313721
+      spriteTanque_77: 7953860303881198872
+      spriteTanque_78: -5404042469242447073
+      spriteTanque_79: 3672685003726446754
+      spriteTanque_8: 8129619187282121451
+      spriteTanque_80: 1917136266961445729
+      spriteTanque_81: 7027924222143349910
+      spriteTanque_82: 2952247338374308398
+      spriteTanque_83: -8735158369186218657
+      spriteTanque_84: 5064075406242996745
+      spriteTanque_85: 8891801382910087846
+      spriteTanque_86: -4293488503985383595
+      spriteTanque_87: -7158350892658354390
+      spriteTanque_88: -1312382673874793377
+      spriteTanque_89: -901434155314864677
+      spriteTanque_9: -9203231360813845595
+      spriteTanque_90: -7431991098245958085
+      spriteTanque_91: -4030102102066941769
+      spriteTanque_92: 6912072589609951410
+      spriteTanque_93: 5887512197004130006
+      spriteTanque_94: 5902045431049619527
+      spriteTanque_95: -6972439043425282560
+      spriteTanque_96: 4409099262482530131
+      spriteTanque_97: -5492321009888687340
+      spriteTanque_98: -3798325852092798419
+      spriteTanque_99: 4771934741441469056
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
