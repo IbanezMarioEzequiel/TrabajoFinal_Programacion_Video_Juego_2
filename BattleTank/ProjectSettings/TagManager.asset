@@ -13,11 +13,11 @@ TagManager:
   - UI
   - Pared
   - Enemigo
-  - 
-  - 
-  - 
-  - 
-  - 
+  - BasePlayer
+  - BaseEnemigo
+  - objectivoRed
+  - TanquePlayer
+  - TanqueEnemigo
   - 
   - 
   - 

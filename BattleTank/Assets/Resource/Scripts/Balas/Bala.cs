@@ -5,14 +5,19 @@ public class Bala : MonoBehaviour
     [SerializeField, Min(0.1f)] private float velocidad = 8f;
     [SerializeField, Min(0.1f)] private float duracion = 1f;
 
-    [SerializeField] private LayerMask capaParedes;
+    private LayerMask capasDeImpacto;
 
     private float tiempoRestante;
 
-    public void Lanzar(Transform puntoDisparo)
+    public void Lanzar(Transform puntoDisparo, LayerMask capasDelDisparo)
     {
-        // Copia la posición y orientación del cañón en el instante del disparo.
-        transform.SetPositionAndRotation(puntoDisparo.position, puntoDisparo.rotation);
+        Lanzar(puntoDisparo.position, puntoDisparo.rotation, capasDelDisparo);
+    }
+
+    public void Lanzar(Vector3 posicion, Quaternion rotacion, LayerMask capasDelDisparo)
+    {
+        capasDeImpacto = capasDelDisparo;
+        transform.SetPositionAndRotation(posicion, rotacion);
         tiempoRestante = duracion;
         gameObject.SetActive(true);
     }
@@ -25,17 +30,19 @@ public class Bala : MonoBehaviour
 
         // Revisamos el tramo que la bala recorrería en este frame.
         RaycastHit2D impacto = Physics2D.Raycast(
-            transform.position, direccion, distancia, capaParedes
+            transform.position, direccion, distancia, capasDeImpacto
         );
 
         if (impacto.collider != null)
         {
-            if (impacto.collider.TryGetComponent<IImpactable>(out var objetivo))
+            Collider2D colliderAlcanzado = impacto.collider;
+            gameObject.SetActive(false);
+
+            if (colliderAlcanzado.TryGetComponent<IImpactable>(out var objetivo))
             {
                 objetivo.RecibirImpacto();
             }
 
-            gameObject.SetActive(false);
             return;
         }
 
