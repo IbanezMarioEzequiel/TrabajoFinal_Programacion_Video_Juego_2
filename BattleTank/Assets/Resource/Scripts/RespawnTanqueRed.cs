@@ -28,7 +28,7 @@ public class RespawnTanqueRed : NetworkBehaviour
     {
         if (!IsServer) return;
 
-        puntos = NetworkManager.GetComponent<AparicionTanquesRed>();
+        puntos = FindFirstObjectByType<AparicionTanquesRed>();
         partida = FindFirstObjectByType<PartidaRed>();
         vida.DestruidoEnServidor += ProgramarReaparicion;
     }
