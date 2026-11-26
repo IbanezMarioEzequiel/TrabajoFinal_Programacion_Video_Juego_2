@@ -5,6 +5,10 @@ using UnityEngine.SceneManagement;
 public static class SesionCampana
 {
     public static readonly string[] Escenas = { "Deposito", "Canales", "Ciudadela" };
+    static readonly int[] potencia = {1,1};
+    public static int Dano(int jugador) => potencia[jugador-1];
+    public static void Mejorar(int jugador) => potencia[jugador-1]++;
+    public static void ReplicarDano(int uno,int dos) { potencia[0]=uno; potencia[1]=dos; }
     public static bool Cooperativo { get; private set; }
     public static int Vidas { get; private set; } = 3;
     public static int Bajas { get; private set; }
@@ -17,6 +21,7 @@ public static class SesionCampana
     public static void Reiniciar(bool cooperativo)
     {
         Cooperativo = cooperativo;
+        ReplicarDano(1,1);
         Vidas = 3;
         Bajas = 0;
     }

@@ -3,7 +3,7 @@ using System.Collections;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 
-public enum SonidoBT : byte { Seleccion, Disparo, Impacto, Explosion, VidaExtra, Victoria, Derrota, Alarma }
+public enum SonidoBT : byte { Seleccion, Disparo, Impacto, Explosion, VidaExtra, Victoria, Derrota, Alarma, MejoraDano }
 
 /// <summary>Un reproductor persistente para música y otro para efectos superpuestos.</summary>
 public sealed class AudioTactico : MonoBehaviour

@@ -23,13 +23,13 @@ public class PoolBalas : MonoBehaviour
         DispararDesde(puntoDisparo.position, puntoDisparo.rotation, capasDeImpacto);
     }
 
-    public void DispararDesde(Vector3 posicion, Quaternion rotacion, LayerMask capasDeImpacto)
+    public void DispararDesde(Vector3 posicion, Quaternion rotacion, LayerMask capasDeImpacto, int dano=1)
     {
         foreach (Bala bala in balas)
         {
             if (bala.gameObject.activeSelf) continue;
 
-            bala.Lanzar(posicion, rotacion, capasDeImpacto);
+            bala.Lanzar(posicion, rotacion, capasDeImpacto, dano);
             return;
         }
     }

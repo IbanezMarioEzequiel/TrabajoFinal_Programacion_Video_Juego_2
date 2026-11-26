@@ -20,12 +20,13 @@ public sealed class MapaTactico
     public char Celda(int x, int y) => filas[Alto-1-y][x];
     public float FactorMovimiento(Vector2 p) => Celda(Mathf.RoundToInt(p.x),Mathf.RoundToInt(p.y))=='~' ? .58f : 1f;
     bool Libre(int x, int y) => x>=0 && y>=0 && x<Ancho && y<Alto && Celda(x,y)!='#';
+    bool Transitable(int x,int y) => Libre(x,y) && Celda(x,y)!='B';
     public bool Cabe(Vector2 p)
     {
         const float radio = .32f;
         int x0=Mathf.RoundToInt(p.x-radio), x1=Mathf.RoundToInt(p.x+radio);
         int y0=Mathf.RoundToInt(p.y-radio), y1=Mathf.RoundToInt(p.y+radio);
-        return Libre(x0,y0) && Libre(x1,y0) && Libre(x0,y1) && Libre(x1,y1);
+        return Transitable(x0,y0) && Transitable(x1,y0) && Transitable(x0,y1) && Transitable(x1,y1);
     }
     // Búsqueda en anchura: devuelve solo el próximo paso; reutiliza la memoria entre consultas.
     public Vector2Int Proximo(Vector2Int inicio, Vector2Int destino)
@@ -42,6 +43,7 @@ public sealed class MapaTactico
             {
                 var vecino=actual+paso;
                 if (!Libre(vecino.x,vecino.y) || visitado[vecino.x,vecino.y]) continue;
+                if(vecino!=destino && Celda(vecino.x,vecino.y)=='B') continue;
                 primero[vecino.x,vecino.y]=actual==inicio ? vecino : primero[actual.x,actual.y];
                 if (vecino==destino) return primero[vecino.x,vecino.y];
                 visitado[vecino.x,vecino.y]=true;

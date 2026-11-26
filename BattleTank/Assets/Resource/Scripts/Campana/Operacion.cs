@@ -18,6 +18,13 @@ public sealed class Operacion : MonoBehaviour
     public bool Preparada {get; private set;}
     public List<TanqueCampana> ListaAliados => aliados;
     public List<TanqueCampana> ListaEnemigos => enemigos;
+    [SerializeField] BaseCampana baseAzul;
+    public BaseCampana Base => baseAzul;
+    public MuroCampana Muro {get; private set;}
+    public BotinesDeFase Botines {get;} = new BotinesDeFase();
+    readonly ModuloDeDano[] fichas = new ModuloDeDano[2];
+    public bool EnCombate => !Detenida && !Botines.EnRecogida;
+    float avanzarDesde;
     Camera camara;
     int creados, eliminados, turnoEntrada;
     int Objetivo => 5 + etapa*2 + (etapa==2 ? 1 : 0);
@@ -41,10 +48,12 @@ public sealed class Operacion : MonoBehaviour
     void Start()
     {
         Red=GetComponent<EnlaceCampana>();
+        baseAzul.Preparar(this);
+        Muro=MuroCampana.Rodear(baseAzul,this);
         Mapa=new MapaTactico(filas);
         CapaPared=LayerMask.GetMask("Pared");
-        ContraAliados=CapaPared | LayerMask.GetMask("Player");
-        ContraEnemigos=CapaPared | LayerMask.GetMask("Enemigo");
+        ContraAliados=CapaPared | LayerMask.GetMask("Player","BasePlayer");
+        ContraEnemigos=CapaPared | LayerMask.GetMask("Enemigo","BasePlayer");
         camara=Camera.main;
         camara.transform.position=new Vector3((Mapa.Ancho-1)*.5f,(Mapa.Alto-1)*.5f,-10);
         camara.backgroundColor=PanelTactico.Fondo;
@@ -69,7 +78,18 @@ public sealed class Operacion : MonoBehaviour
     void Update()
     {
         camara.orthographicSize=Mathf.Max(Mapa.Alto*.5f+.9f,(Mapa.Ancho*.5f+.4f)/camara.aspect);
-        if (Red.Invitado || Red.Esperando || Detenida || Time.time<siguiente || creados>=Objetivo || enemigos.Count>=(etapa==2?4:3)) return;
+        if(Red.Invitado || Red.Esperando) return;
+        if(Botines.EnRecogida)
+        {
+            if(!Detenida) RecogerBotines();
+            else if(victoria && etapa<2 && Time.time>=avanzarDesde)
+            {
+                avanzarDesde=Time.time+1;
+                Continuar();
+            }
+            return;
+        }
+        if (Detenida || Time.time<siguiente || creados>=Objetivo || enemigos.Count>=(etapa==2?4:3)) return;
         bool esJefe=etapa==2 && creados==Objetivo-1;
         if (esJefe && enemigos.Count>0) return;
         var p=entradas[turnoEntrada++%entradas.Count];
@@ -92,15 +112,64 @@ public sealed class Operacion : MonoBehaviour
     {
         enemigos.Remove(tanque);
         if(SesionCampana.RegistrarBaja()) { avisoHasta=Time.time+2.3f; Sonar(SonidoBT.VidaExtra); }
-        if(++eliminados==Objetivo) Finalizar(true);
+        if(++eliminados==Objetivo) SoltarBotines(tanque.Posicion);
+    }
+    void SoltarBotines(Vector2 origen)
+    {
+        bool dos=aliados.Count==2;
+        Vector2 uno=CeldaParaBotin(origen,Vector2.negativeInfinity);
+        Vector2 otro=dos?CeldaParaBotin(origen,uno):Vector2.zero;
+        Botines.Soltar(dos,uno,otro);
+        MostrarBotines();
+    }
+    Vector2 CeldaParaBotin(Vector2 origen,Vector2 ocupada)
+    {
+        // Busca suelo libre cerca de la última baja y fuera del tanque, para que recoger sea una acción.
+        float mejor=float.PositiveInfinity;
+        Vector2 resultado=origen;
+        for(int y=1;y<Mapa.Alto-1;y++) for(int x=1;x<Mapa.Ancho-1;x++)
+        {
+            var p=new Vector2(x,y);
+            if(!Mapa.Cabe(p) || (p-ocupada).sqrMagnitude<2 || (AliadoCercano(p).Posicion-p).sqrMagnitude<1.2f) continue;
+            float distancia=(p-origen).sqrMagnitude;
+            if(distancia>=mejor) continue;
+            mejor=distancia; resultado=p;
+        }
+        return resultado;
+    }
+    void MostrarBotines()
+    {
+        for(int i=0;i<fichas.Length;i++)
+        {
+            if(Botines.Falta(i+1))
+            {
+                if(!fichas[i]) fichas[i]=ModuloDeDano.Crear(transform,i+1,i==0?Botines.Punto1:Botines.Punto2);
+            }
+            else if(fichas[i]) { Destroy(fichas[i].gameObject); fichas[i]=null; }
+        }
+    }
+    void RecogerBotines()
+    {
+        foreach(var aliado in aliados)
+        {
+            if(!Botines.Recoger(aliado.Id,aliado.Posicion)) continue;
+            SesionCampana.Mejorar(aliado.Id);
+            Sonar(SonidoBT.MejoraDano);
+            MostrarBotines();
+        }
+        if(Botines.TodosRecogidos) Finalizar(true);
     }
     public void Finalizar(bool ganada)
     {
-        Sonar(ganada?SonidoBT.Victoria:SonidoBT.Derrota);
+        if(Detenida || (ganada && !Botines.TodosRecogidos)) return;
+        avanzarDesde=Time.time+1.15f;
+        if(!ganada) Sonar(SonidoBT.Derrota);
+        else Invoke(nameof(SonarVictoria),.45f);
         victoria=ganada;
         Detenida=true;
         // El HUD comparte este objeto con el pool y continúa activo tras la última baja.
     }
+    void SonarVictoria() => Sonar(SonidoBT.Victoria);
     public void Salir()
     {
         if(Red.EnLinea) FindFirstObjectByType<MenuSala>()?.Salir();
@@ -111,26 +180,31 @@ public sealed class Operacion : MonoBehaviour
         AudioTactico.Emitir(sonido);
         if(Red.IsSpawned && Red.IsServer) Red.SonidoRpc(sonido);
     }
-    public void Disparar(Vector2 p, Quaternion giro, bool aliado,bool triple)
+    public void Disparar(Vector2 p, Quaternion giro, bool aliado,bool triple,int dano)
     {
-        MostrarDisparo(p,giro,aliado,triple);
+        MostrarDisparo(p,giro,aliado,triple,dano);
         if(Red.IsSpawned && Red.IsServer) Red.DisparoRpc(p,giro,aliado,triple);
     }
-    public void MostrarDisparo(Vector2 p,Quaternion giro,bool aliado,bool triple)
+    public void MostrarDisparo(Vector2 p,Quaternion giro,bool aliado,bool triple,int dano=1)
     {
         var capas=aliado?ContraEnemigos:ContraAliados;
-        Balas.DispararDesde(p,giro,capas);
+        Balas.DispararDesde(p,giro,capas,dano);
         if(triple)
         {
-            Balas.DispararDesde(p,giro*Quaternion.Euler(0,0,14),capas);
-            Balas.DispararDesde(p,giro*Quaternion.Euler(0,0,-14),capas);
+            Balas.DispararDesde(p,giro*Quaternion.Euler(0,0,14),capas,dano);
+            Balas.DispararDesde(p,giro*Quaternion.Euler(0,0,-14),capas,dano);
         }
         AudioTactico.Tocar(true);
     }
     // Las réplicas conservan su identidad entre paquetes; las balas del invitado son visuales.
-    public void Replicar(EnlaceCampana.Pose[] poses,int cantidad,int vidas,int bajas,int restantes,bool detenida,bool ganada,bool premio)
+    public void Replicar(EnlaceCampana.Pose[] poses,int cantidad,int vidas,int bajas,int restantes,bool detenida,bool ganada,bool premio,EnlaceCampana.Sector sector)
     {
         SesionCampana.Replicar(vidas,bajas);
+        SesionCampana.ReplicarDano(sector.dano1,sector.dano2);
+        if(Muro.Salud!=sector.muroHp) Muro.Mostrar(sector.muroHp);
+        if(Base.Salud!=sector.baseHp) Base.Mostrar(sector.baseHp);
+        Botines.Aplicar(sector.emitidos,sector.pendientes,sector.uno,sector.dos);
+        MostrarBotines();
         eliminados=Objetivo-restantes; Detenida=detenida; victoria=ganada;
         avisoHasta=premio?Time.time+.2f:0;
         for(int i=enemigos.Count-1;i>=0;i--)
@@ -156,6 +230,7 @@ public sealed class Operacion : MonoBehaviour
     }
     public void Continuar()
     {
+        if(!Detenida || (victoria && !Botines.TodosRecogidos)) return;
         if(Red.EnLinea)
         {
             if(!Red.IsServer || !InicioDueloRed.AmbosListos) return;

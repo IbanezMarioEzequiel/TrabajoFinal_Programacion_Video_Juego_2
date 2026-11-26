@@ -11,6 +11,12 @@ public sealed class EnlaceCampana : NetworkBehaviour
         public Vector2 posicion, frente;
     }
 
+    public struct Sector : INetworkSerializeByMemcpy
+    {
+        public int muroHp,baseHp,dano1,dano2,emitidos,pendientes;
+        public Vector2 uno,dos;
+    }
+
     Operacion juego;
     float proximaEntrada, proximoEstado, vencimiento;
     uint secuenciaEntrada, ultimaEntrada, secuenciaEstado, ultimoEstado;
@@ -46,8 +52,11 @@ public sealed class EnlaceCampana : NetworkBehaviour
         int cantidad=0;
         foreach(var aliado in juego.ListaAliados) buffer[cantidad++]=aliado.Capturar();
         foreach(var enemigo in juego.ListaEnemigos) buffer[cantidad++]=enemigo.Capturar();
+        var botines=juego.Botines;
+        var sector=new Sector {muroHp=juego.Muro.Salud,baseHp=juego.Base.Salud,dano1=SesionCampana.Dano(1),dano2=SesionCampana.Dano(2),
+            emitidos=botines.Emitidos,pendientes=botines.Pendientes,uno=botines.Punto1,dos=botines.Punto2};
         EstadoRpc(++secuenciaEstado,buffer,cantidad,SesionCampana.Vidas,SesionCampana.Bajas,juego.Restantes,
-            juego.Detenida,juego.Victoria,juego.RecompensaVisible);
+            juego.Detenida,juego.Victoria,juego.RecompensaVisible,sector);
     }
     [Rpc(SendTo.Server,InvokePermission=RpcInvokePermission.Everyone,Delivery=RpcDelivery.Unreliable)]
     void MandosRpc(uint secuencia,byte t,RpcParams rpc=default)
@@ -57,11 +66,11 @@ public sealed class EnlaceCampana : NetworkBehaviour
     }
     [Rpc(SendTo.NotServer,InvokePermission=RpcInvokePermission.Server,Delivery=RpcDelivery.Unreliable)]
     void EstadoRpc(uint secuencia,Pose[] poses,int cantidad,int vidas,int bajas,int restantes,
-        bool detenida,bool victoria,bool premio)
+        bool detenida,bool victoria,bool premio,Sector sector)
     {
         if(!juego.Preparada || secuencia<=ultimoEstado) return;
         ultimoEstado=secuencia;
-        juego.Replicar(poses,cantidad,vidas,bajas,restantes,detenida,victoria,premio);
+        juego.Replicar(poses,cantidad,vidas,bajas,restantes,detenida,victoria,premio,sector);
     }
     [Rpc(SendTo.NotServer,InvokePermission=RpcInvokePermission.Server)]
     public void DisparoRpc(Vector2 posicion,Quaternion giro,bool aliado,bool triple)
