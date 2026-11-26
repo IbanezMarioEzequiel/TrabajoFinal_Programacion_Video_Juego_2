@@ -1,7 +1,6 @@
 using System;
 using System.Globalization;
 using Unity.Netcode;
-using UnityEditor.PackageManager;
 using UnityEngine;
 
 [RequireComponent(typeof(PlayerMovement))]
@@ -48,7 +47,7 @@ public class PlayerControllerRed : NetworkBehaviour
 
     private void Update()
     {
-        if (partida.Terminada) return;
+        if (!IsSpawned || !IsOwner || partida == null || partida.Terminada) return;
 
         if (Input.GetKeyDown(KeyCode.Space) || Input.GetMouseButtonDown(0))
         {
@@ -112,6 +111,7 @@ public class PlayerControllerRed : NetworkBehaviour
 
         LayerMask objetivos = esTanqueAzul ? objetivosDelAzul : objetivosDelRojo;
 
+        AudioTactico.Tocar(true);
         poolVisual.DispararDesde(posicion, rotacion, objetivos);
     }
 

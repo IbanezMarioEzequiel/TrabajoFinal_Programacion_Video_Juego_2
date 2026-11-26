@@ -1,0 +1,97 @@
+using UnityEngine;
+
+/// <summary>Usa el mismo movimiento y daño para ambos jugadores, los enemigos y el jefe.</summary>
+[DefaultExecutionOrder(-30)]
+public sealed class TanqueCampana : MonoBehaviour, IImpactable
+{
+    Operacion partida;
+    SpriteRenderer visual;
+    Blindaje clase;
+    int mando, resistencia;
+    float velocidad, intervalo, listo, protegido;
+    Vector2 frente=Vector2.up, destino, origen;
+    public int Salud { get; private set; }
+    public bool EsJefe => clase==Blindaje.Jefe;
+    public Vector2 Posicion => transform.position;
+    public void Configurar(Operacion arena, SpriteRenderer sprite, Blindaje tipo, int control, int salud, float rapidez, float espera)
+    {
+        partida=arena; visual=sprite; clase=tipo; mando=control;
+        Salud=resistencia=salud; velocidad=rapidez; intervalo=espera;
+        origen=destino=Posicion;
+        listo=Time.time+.6f;
+    }
+    void Update()
+    {
+        if (partida.Detenida) return;
+        if (mando==0) ConducirIA(); else ConducirJugador();
+    }
+    void ConducirJugador()
+    {
+        bool primero=mando==1;
+        float x=Eje(primero?KeyCode.D:KeyCode.RightArrow, primero?KeyCode.A:KeyCode.LeftArrow);
+        float y=Eje(primero?KeyCode.W:KeyCode.UpArrow, primero?KeyCode.S:KeyCode.DownArrow);
+        var direccion=new Vector2(x,y).normalized;
+        if (direccion!=Vector2.zero)
+        {
+            Vector2 paso=direccion*velocidad*Mathf.Min(Time.deltaTime,.05f);
+            Vector2 p=Posicion;
+            if (partida.Mapa.Cabe(p+new Vector2(paso.x,0))) p.x+=paso.x;
+            if (partida.Mapa.Cabe(p+new Vector2(0,paso.y))) p.y+=paso.y;
+            transform.position=p;
+            Apuntar(direccion);
+        }
+        if (Input.GetKey(primero?KeyCode.Space:KeyCode.Return)) Disparar();
+        visual.enabled=Time.time>=protegido || Mathf.FloorToInt(Time.time*12)%2==0;
+    }
+    static int Eje(KeyCode positivo, KeyCode negativo) =>
+        (Input.GetKey(positivo)?1:0)-(Input.GetKey(negativo)?1:0);
+    void ConducirIA()
+    {
+        Vector2 p=Posicion;
+        Vector2 blanco=partida.AliadoCercano(p).Posicion;
+        Vector2 delta=blanco-p;
+        bool visible=delta.sqrMagnitude<44 && !Physics2D.Linecast(p,blanco,partida.CapaPared);
+        if (visible)
+        {
+            if(delta.sqrMagnitude>.001f) Apuntar(delta.normalized);
+            Disparar();
+            if(delta.sqrMagnitude<15) return;
+        }
+        if ((destino-p).sqrMagnitude<.0001f)
+            destino=partida.Mapa.Proximo(Vector2Int.RoundToInt(p),Vector2Int.RoundToInt(blanco));
+        if(!visible && destino!=p) Apuntar((destino-p).normalized);
+        transform.position=Vector2.MoveTowards(p,destino,velocidad*Time.deltaTime);
+    }
+    void Apuntar(Vector2 direccion) { frente=direccion; visual.transform.up=direccion; }
+    void Disparar()
+    {
+        if (Time.time<listo) return;
+        listo=Time.time+intervalo;
+        Quaternion giro=Quaternion.FromToRotation(Vector3.up,frente);
+        var mascara=mando==0 ? partida.ContraAliados : partida.ContraEnemigos;
+        partida.Balas.DispararDesde(Posicion,giro,mascara);
+        if(EsJefe)
+        {
+            partida.Balas.DispararDesde(Posicion,giro*Quaternion.Euler(0,0,14),mascara);
+            partida.Balas.DispararDesde(Posicion,giro*Quaternion.Euler(0,0,-14),mascara);
+        }
+        AudioTactico.Tocar(true);
+    }
+    public void RecibirImpacto()
+    {
+        if (partida.Detenida || Salud<=0 || Time.time<protegido) return;
+        if (--Salud>0) return;
+        if (mando==0)
+        {
+            gameObject.SetActive(false);
+            partida.EnemigoDerrotado(this);
+            Destroy(gameObject);
+            return;
+        }
+        SesionCampana.PerderVida();
+        if (SesionCampana.Vidas==0) { partida.Finalizar(false); return; }
+        Salud=resistencia;
+        transform.position=origen;
+        protegido=Time.time+2;
+    }
+}

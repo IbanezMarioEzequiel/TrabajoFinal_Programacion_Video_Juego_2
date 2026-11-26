@@ -14,6 +14,15 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/SampleScene.unity
     guid: 8c9cfa26abfee488c85f1582747f6a02
+  - enabled: 1
+    path: Assets/Scenes/Deposito.unity
+    guid: a8224ceb31db4ce39949edd1c8b1b7df
+  - enabled: 1
+    path: Assets/Scenes/Canales.unity
+    guid: f146e1c6f35743c296272bbd4cb80287
+  - enabled: 1
+    path: Assets/Scenes/Ciudadela.unity
+    guid: 5792e55267c74cd98b3aa91d2e661188
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
   m_UseUCBPForAssetBundles: 0
