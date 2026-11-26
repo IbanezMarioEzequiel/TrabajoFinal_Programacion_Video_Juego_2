@@ -10,6 +10,8 @@ public class VidaBaseRed : NetworkBehaviour ,IImpactable
         NetworkVariableWritePermission.Server
     );
 
+    public int Resistencia => vida.Value;
+    private bool Azul => gameObject.layer==LayerMask.NameToLayer("BasePlayer");
     private SpriteRenderer dibujo;
     private BoxCollider2D colision;
     [SerializeField] private PartidaRed partida;
@@ -49,6 +51,7 @@ public class VidaBaseRed : NetworkBehaviour ,IImpactable
     private void AlCambiarVida(int anterior, int actual)
     {
         MostrarVida(actual);
+        AudioTactico.Emitir(actual==0?SonidoBT.Explosion:SonidoBT.Impacto);
         Debug.Log($"Base: {actual} de 3 puntos de vida.", this);
     }
 
@@ -57,8 +60,7 @@ public class VidaBaseRed : NetworkBehaviour ,IImpactable
         dibujo.enabled = actual > 0;
         colision.enabled = actual > 0;
 
-        if (actual == 3) dibujo.color = Color.green;
-        else if (actual == 2) dibujo.color = Color.yellow;
-        else dibujo.color = Color.red;
+        Color equipo=Azul?Color.cyan:new Color(1,.28f,.22f);
+        dibujo.color=Color.Lerp(Color.white,equipo,.4f+.2f*actual);
     }
 }

@@ -9,7 +9,8 @@ public class MenuSala : MonoBehaviour
 {
     ConexionRelay conexion;
     NetworkManager gestor;
-    bool sala, ocupado, regresar;
+    bool sala, ocupado, regresar, duelo;
+    public void Salir() => regresar = true;
     string entrada = "", codigo = "", mensaje = "";
     void Awake()
     {
@@ -26,7 +27,7 @@ public class MenuSala : MonoBehaviour
     }
     void AlSalirJugador(ulong id)
     {
-        if (SceneManager.GetActiveScene().name == "PruevaRed") regresar = true;
+        if (SceneManager.GetActiveScene().name != "Menu") regresar = true;
     }
     void Update()
     {
@@ -37,12 +38,12 @@ public class MenuSala : MonoBehaviour
         SceneManager.LoadScene("Menu");
         regresar = false;
     }
-    void Desconectado(bool host) { mensaje = "Se cerró la conexión."; codigo = ""; }
+    void Desconectado(bool host) { mensaje = string.IsNullOrEmpty(gestor.DisconnectReason) ? "Se cerró la conexión." : gestor.DisconnectReason; codigo = ""; }
     void OnGUI()
     {
         if (SceneManager.GetActiveScene().name != "Menu")
         {
-            if (GUI.Button(new Rect(Screen.width-118,12,106,32), "Salir del duelo")) regresar = true;
+            if (SceneManager.GetActiveScene().name == "PruevaRed" && GUI.Button(new Rect(Screen.width-118,12,106,32), "Salir del duelo")) regresar = true;
             return;
         }
         var anterior = GUI.matrix;
@@ -51,8 +52,8 @@ public class MenuSala : MonoBehaviour
         Texto(new Rect(42,42,370,35), "OPERACIONES   /   BLINDADOS", 2);
         Texto(new Rect(39,91,470,84), "BATTLE TANK", 0);
         Bloque(new Rect(42,190,52,4), Acento);
-        Texto(new Rect(42,223,360,95), sala ? "Duelo de bases para dos jugadores por internet." : "Tres operaciones. Una reserva de vidas. Abrite paso hasta la Ciudadela.");
-        Texto(new Rect(42,367,365,75), sala ? "Compartí el código con tu rival." : "J1   WASD + Espacio\nJ2   Flechas + Enter");
+        Texto(new Rect(42,223,360,95), sala ? (duelo ? "Duelo PvP. Destruí la base del rival." : "Campaña por código. Dos tanques, un equipo y vidas compartidas.") : "Tres operaciones. Una reserva de vidas. Abrite paso hasta la Ciudadela.");
+        Texto(new Rect(42,367,365,75), sala ? "Cada jugador usa WASD + Espacio en su equipo." : "J1   WASD + Espacio\nJ2   Flechas + Enter");
         Texto(new Rect(42,465,280,32), "VOLUMEN   " + Mathf.RoundToInt(AudioListener.volume*100) + "%", 2);
         if (Boton(new Rect(42,502,62,43),"−")) AudioTactico.Volumen(AudioListener.volume-.1f);
         if (Boton(new Rect(112,502,62,43),"+")) AudioTactico.Volumen(AudioListener.volume+.1f);
@@ -64,7 +65,13 @@ public class MenuSala : MonoBehaviour
         Texto(new Rect(480,114,405,30),"NUEVA PARTIDA",2);
         if (Boton(new Rect(480,165,410,54),"Solitario")) AbrirCampana(false);
         if (Boton(new Rect(480,237,410,54),"Multijugador local · Cooperativo")) AbrirCampana(true);
-        if (Boton(new Rect(480,309,410,54),"Invitación por código")) sala = true;
+        if (Boton(new Rect(480,309,410,54),"Campaña por código")) ElegirSala(false);
+        if (Boton(new Rect(480,381,410,54),"Duelo PvP por código")) ElegirSala(true);
+    }
+    void ElegirSala(bool esDuelo)
+    {
+        duelo=esDuelo; sala=true; entrada=codigo=mensaje="";
+        GetComponent<InicioDueloRed>().Configurar(esDuelo);
     }
     void AbrirCampana(bool local)
     {
@@ -74,7 +81,7 @@ public class MenuSala : MonoBehaviour
     }
     void MostrarSala()
     {
-        Texto(new Rect(480,73,410,32),"SALA PRIVADA",2);
+        Texto(new Rect(480,73,410,32),duelo ? "DUELO PVP" : "CAMPAÑA COOPERATIVA",2);
         GUI.enabled = !ocupado;
         if (gestor.IsHost)
         {

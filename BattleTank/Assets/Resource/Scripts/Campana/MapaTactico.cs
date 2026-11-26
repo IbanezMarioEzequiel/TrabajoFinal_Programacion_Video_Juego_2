@@ -18,6 +18,7 @@ public sealed class MapaTactico
         primero = new Vector2Int[Ancho,Alto];
     }
     public char Celda(int x, int y) => filas[Alto-1-y][x];
+    public float FactorMovimiento(Vector2 p) => Celda(Mathf.RoundToInt(p.x),Mathf.RoundToInt(p.y))=='~' ? .58f : 1f;
     bool Libre(int x, int y) => x>=0 && y>=0 && x<Ancho && y<Alto && Celda(x,y)!='#';
     public bool Cabe(Vector2 p)
     {

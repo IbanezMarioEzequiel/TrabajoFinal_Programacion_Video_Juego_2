@@ -5,7 +5,7 @@ public sealed class TerrenoTactico : MonoBehaviour
 {
     Texture2D textura;
     Sprite sprite;
-    public void Construir(MapaTactico mapa, Color color)
+    public void Construir(MapaTactico mapa, Color color, int etapa)
     {
         const int lado=12;
         int ancho=mapa.Ancho*lado, alto=mapa.Alto*lado;
@@ -13,7 +13,8 @@ public sealed class TerrenoTactico : MonoBehaviour
         var pixeles=new Color32[ancho*alto];
         for(int y=0;y<mapa.Alto;y++) for(int x=0;x<mapa.Ancho;x++)
         {
-            bool muro=mapa.Celda(x,y)=='#';
+            char celda=mapa.Celda(x,y);
+            bool muro=celda=='#';
             if(muro)
             {
                 var pared=new GameObject("Cobertura");
@@ -28,6 +29,17 @@ public sealed class TerrenoTactico : MonoBehaviour
                     (u==0 || v==0 ? .18f : ((x+y)%2==0 ? .26f : .28f));
                 if(muro && (u==2 || u==9) && (v==2 || v==9)) luz=.84f;
                 Color tono=color*luz; tono.a=1;
+                // Chapa ondulada, cauces con pasarelas y mampostería de la fortaleza.
+                if(etapa==0 && muro)
+                    tono=Color.Lerp(tono,new Color(.65f,.42f,.22f),u%4==0?.64f:.25f);
+                if(etapa==0 && !muro && y==mapa.Alto/2-1 && v==2 && u<7)
+                    tono=new Color(.56f,.49f,.29f);
+                if(celda=='~') tono=(v+2*x+y)%7==0 && u<8 ? new Color(.26f,.56f,.63f) : new Color(.12f,.31f,.39f);
+                if(celda=='=') tono=(u==0||v<2||v>9) ? new Color(.28f,.24f,.17f) : new Color(.65f,.53f,.31f);
+                if(etapa==2 && muro)
+                    tono=(v%6==0 || (u+(v<6?0:6))%12==0) ? new Color(.20f,.16f,.22f) : Color.Lerp(tono,new Color(.48f,.40f,.47f),.42f);
+                if(etapa==2 && !muro && x==mapa.Ancho/2)
+                    tono=(u==1||u==10) ? new Color(.62f,.48f,.24f) : new Color(.32f,.14f,.19f);
                 pixeles[(y*lado+v)*ancho+x*lado+u]=tono;
             }
         }

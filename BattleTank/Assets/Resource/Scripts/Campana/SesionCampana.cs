@@ -10,10 +10,15 @@ public static class SesionCampana
     public static int Bajas { get; private set; }
     public static void Nueva(bool cooperativo)
     {
+        Reiniciar(cooperativo);
+        SceneManager.LoadScene(Escenas[0]);
+    }
+    public static void Replicar(int vidas,int bajas) { Vidas=vidas; Bajas=bajas; }
+    public static void Reiniciar(bool cooperativo)
+    {
         Cooperativo = cooperativo;
         Vidas = 3;
         Bajas = 0;
-        SceneManager.LoadScene(Escenas[0]);
     }
     public static bool RegistrarBaja()
     {

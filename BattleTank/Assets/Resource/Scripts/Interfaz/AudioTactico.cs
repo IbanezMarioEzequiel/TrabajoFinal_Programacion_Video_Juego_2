@@ -1,37 +1,67 @@
+using System;
+using System.Collections;
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
-/// <summary>Genera una sola vez dos efectos breves y guarda el volumen maestro.</summary>
+public enum SonidoBT : byte { Seleccion, Disparo, Impacto, Explosion, VidaExtra, Victoria, Derrota, Alarma }
+
+/// <summary>Un reproductor persistente para música y otro para efectos superpuestos.</summary>
 public sealed class AudioTactico : MonoBehaviour
 {
-    static AudioSource fuente;
-    static AudioClip pulso, disparo;
+    static AudioTactico instancia;
+    AudioSource musica, efectos;
+    AudioClip[] banco;
     [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.BeforeSceneLoad)]
     static void Iniciar()
     {
+        if (instancia) return;
         var objeto = new GameObject("Audio de BattleTank");
         DontDestroyOnLoad(objeto);
-        fuente = objeto.AddComponent<AudioSource>();
-        pulso = Crear(480, .07f);
-        disparo = Crear(180, .13f);
+        instancia = objeto.AddComponent<AudioTactico>();
+    }
+    void Awake()
+    {
+        musica = gameObject.AddComponent<AudioSource>();
+        musica.loop = true; musica.volume = .46f; musica.playOnAwake = false;
+        efectos = gameObject.AddComponent<AudioSource>();
+        string[] nombres = Enum.GetNames(typeof(SonidoBT));
+        banco = new AudioClip[nombres.Length];
+        for(int i=0;i<nombres.Length;i++) banco[i]=Resources.Load<AudioClip>("AudioBT/"+nombres[i]);
         AudioListener.volume = PlayerPrefs.GetFloat("BT.Volumen", .7f);
         Application.targetFrameRate = 120;
+        SceneManager.sceneLoaded += CambiarTema;
     }
-    static AudioClip Crear(float tono, float segundos)
+    void CambiarTema(Scene escena, LoadSceneMode modo)
     {
-        const int frecuencia = 22050;
-        float[] muestras = new float[(int)(segundos * frecuencia)];
-        for (int i=0; i<muestras.Length; i++)
+        if(modo!=LoadSceneMode.Single) return;
+        StopAllCoroutines();
+        StartCoroutine(Relevar(escena.name));
+    }
+    IEnumerator Relevar(string nombre)
+    {
+        var carga=Resources.LoadAsync<AudioClip>("AudioBT/"+nombre);
+        while(musica.isPlaying && musica.volume>0)
         {
-            float t = (float)i / muestras.Length;
-            muestras[i] = .22f * (1-t)*(1-t) * Mathf.Sin(2*Mathf.PI*tono*i/frecuencia*(1-.35f*t));
+            musica.volume=Mathf.MoveTowards(musica.volume,0,Time.unscaledDeltaTime*2);
+            yield return null;
         }
-        var clip = AudioClip.Create("Pulso " + tono, muestras.Length, 1, frecuencia, false);
-        clip.SetData(muestras, 0);
-        return clip;
+        yield return carga;
+        musica.Stop(); musica.clip=carga.asset as AudioClip;
+        if(!musica.clip) yield break;
+        musica.volume=0; musica.Play();
+        while(musica.volume<.46f)
+        {
+            musica.volume=Mathf.MoveTowards(musica.volume,.46f,Time.unscaledDeltaTime);
+            yield return null;
+        }
     }
-    public static void Tocar(bool esDisparo)
+    void OnDestroy(){ SceneManager.sceneLoaded-=CambiarTema; }
+    public static void Tocar(bool disparo) => Emitir(disparo ? SonidoBT.Disparo : SonidoBT.Seleccion);
+    public static void Emitir(SonidoBT sonido)
     {
-        if (fuente) fuente.PlayOneShot(esDisparo ? disparo : pulso);
+        if(!instancia) return;
+        var clip=instancia.banco[(int)sonido];
+        if(clip) instancia.efectos.PlayOneShot(clip,sonido==SonidoBT.Disparo?.65f:1f);
     }
     public static void Volumen(float valor)
     {

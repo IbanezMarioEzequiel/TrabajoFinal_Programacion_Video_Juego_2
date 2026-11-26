@@ -11,6 +11,14 @@ public class InicioDueloRed : MonoBehaviour
 
     private NetworkManager gestor;
     private bool iniciarCarga;
+    private bool duelo;
+    public static bool AmbosListos { get; private set; }
+    public void Configurar(bool esDuelo)
+    {
+        duelo=esDuelo;
+        AmbosListos=false;
+        gestor.NetworkConfig.ConnectionData=new byte[]{(byte)(duelo?2:1)};
+    }
 
     private void Awake()
     {
@@ -25,7 +33,11 @@ public class InicioDueloRed : MonoBehaviour
         NetworkManager.ConnectionApprovalRequest solicitud,
         NetworkManager.ConnectionApprovalResponse respuesta)
     {
-        respuesta.Approved = true;
+        bool anfitrion = solicitud.ClientNetworkId == NetworkManager.ServerClientId;
+        bool mismoModo = solicitud.Payload != null && solicitud.Payload.Length == 1 &&
+            solicitud.Payload[0] == (duelo ? 2 : 1);
+        respuesta.Approved = anfitrion || (mismoModo && gestor.ConnectedClientsIds.Count < 2);
+        if(!respuesta.Approved) respuesta.Reason = "El código es de otro modo o la sala está completa.";
 
         // El tanque se crea cuando la arena ya está cargada.
         respuesta.CreatePlayerObject = false;
@@ -53,8 +65,9 @@ public class InicioDueloRed : MonoBehaviour
         if (!gestor.IsServer || gestor.ConnectedClientsIds.Count != 2) return;
         if (SceneManager.GetActiveScene().name == escenaArena) return;
 
+        if(!duelo) SesionCampana.Reiniciar(true);
         var estado = gestor.SceneManager.LoadScene(
-            escenaArena,
+            duelo ? escenaArena : SesionCampana.Escenas[0],
             LoadSceneMode.Single
         );
 
@@ -68,13 +81,19 @@ public class InicioDueloRed : MonoBehaviour
         List<ulong> clientesListos,
         List<ulong> clientesConTimeout)
     {
-        if (!gestor.IsServer || nombreEscena != escenaArena) return;
-
-        if (clientesConTimeout.Count > 0 || clientesListos.Count != 2)
+        if (!gestor.IsServer) return;
+        if (clientesConTimeout.Count>0 || clientesListos.Count!=2)
         {
-            Debug.LogError("El duelo no empezó: faltó un jugador por cargar la arena.");
+            GetComponent<MenuSala>().Salir();
             return;
         }
+        if (System.Array.IndexOf(SesionCampana.Escenas,nombreEscena)>=0)
+        {
+            AmbosListos=true;
+            return;
+        }
+        if(nombreEscena!=escenaArena) return;
+
 
         var puntos = FindFirstObjectByType<AparicionTanquesRed>();
 
@@ -100,6 +119,7 @@ public class InicioDueloRed : MonoBehaviour
         }
     }
 
+    public static void PrepararCarga() => AmbosListos=false;
     private void OnDestroy()
     {
         if (gestor == null) return;

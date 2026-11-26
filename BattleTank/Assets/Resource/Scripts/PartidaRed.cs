@@ -24,6 +24,7 @@ public class PartidaRed : NetworkBehaviour
 
     public override void OnNetworkSpawn()
     {
+        resultado.OnValueChanged += AlCambiarResultado;
         if (!IsServer) return;
 
         baseAzul.DestruidaEnServidor += AlCaerBaseAzul;
@@ -32,6 +33,7 @@ public class PartidaRed : NetworkBehaviour
 
     public override void OnNetworkDespawn()
     {
+        resultado.OnValueChanged -= AlCambiarResultado;
         if (!IsServer) return;
 
         baseAzul.DestruidaEnServidor -= AlCaerBaseAzul;
@@ -55,16 +57,21 @@ public class PartidaRed : NetworkBehaviour
         resultado.Value = ganador;
     }
 
-    private void OnGUI()
+    void AlCambiarResultado(Resultado previo,Resultado actual)
     {
-        if (!IsSpawned || !IsClient || !Terminada) return;
-
-        // En tu duelo actual el host es azul y el cliente es rojo.
-        bool gane = IsHost
-            ? resultado.Value == Resultado.GanaAzul
-            : resultado.Value == Resultado.GanaRojo;
-
-        Rect cartel = new Rect((Screen.width - 220f) / 2f, 20f, 220f, 40f);
-        GUI.Box(cartel, gane ? "¡VICTORIA!" : "DERROTA");
+        if(actual==Resultado.EnJuego) return;
+        bool victoria=IsHost ? actual==Resultado.GanaAzul : actual==Resultado.GanaRojo;
+        AudioTactico.Emitir(victoria?SonidoBT.Victoria:SonidoBT.Derrota);
+    }
+    void OnGUI()
+    {
+        if(!IsSpawned || !IsClient) return;
+        string equipo=IsHost?"AZUL":"ROJO";
+        GUI.Box(new Rect(12,12,290,48),"DUELO PvP  /  EQUIPO "+equipo+
+            "\nBase azul  "+baseAzul.Resistencia+"/3     Base roja  "+baseRoja.Resistencia+"/3");
+        if(!Terminada) return;
+        bool gane=IsHost ? resultado.Value==Resultado.GanaAzul : resultado.Value==Resultado.GanaRojo;
+        GUI.Box(new Rect((Screen.width-290)*.5f,(Screen.height-56)*.5f,290,56),
+            gane?"VICTORIA\nDestruiste la base rival.":"DERROTA\nCayó tu base.");
     }
 }

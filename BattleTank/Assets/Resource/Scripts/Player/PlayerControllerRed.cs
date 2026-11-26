@@ -49,6 +49,11 @@ public class PlayerControllerRed : NetworkBehaviour
     {
         if (!IsSpawned || !IsOwner || partida == null || partida.Terminada) return;
 
+        if (!vidaTanque.EstaVivo)
+        {
+            ultimaEnviada=Direccion.Quieto;
+            return;
+        }
         if (Input.GetKeyDown(KeyCode.Space) || Input.GetMouseButtonDown(0))
         {
             comandoDisparar.Execute();
@@ -59,12 +64,6 @@ public class PlayerControllerRed : NetworkBehaviour
 
         ultimaEnviada = actual;
         EnviarDireccionRpc(actual);
-
-        if (!vidaTanque.EstaVivo)
-        {
-            ultimaEnviada = Direccion.Quieto;
-            return;
-        }
     }
 
     private Direccion LeerDireccion()

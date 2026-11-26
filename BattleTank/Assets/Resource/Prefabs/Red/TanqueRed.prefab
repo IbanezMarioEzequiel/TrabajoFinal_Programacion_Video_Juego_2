@@ -465,10 +465,10 @@ MonoBehaviour:
   intervaloDisparo: 0.3
   objetivosDelAzul:
     serializedVersion: 2
-    m_Bits: 4416
+    m_Bits: 4672
   objetivosDelRojo:
     serializedVersion: 2
-    m_Bits: 2624
+    m_Bits: 2368
 --- !u!114 &6204362421861801229
 MonoBehaviour:
   m_ObjectHideFlags: 0
