@@ -19,12 +19,18 @@ public class PlayerMovement : MonoBehaviour
     {
         if (direccion == Vector2.zero) return;
 
-        DireccionActual = direccion;
-
-        // Alinea el eje superior del dibujo con la dirección de movimiento.
-        visual.up = DireccionActual;
+        Orientar(direccion);
 
         Vector2 desplazamiento = direccion * velocidad * Time.fixedDeltaTime;
         cuerpo.MovePosition(cuerpo.position + desplazamiento);
+    }
+    public void Orientar(Vector2 direccion)
+    {
+        DireccionActual = direccion;
+        visual.up = direccion;
+    }
+    public void Detener()
+    {
+        cuerpo.linearVelocity = Vector2.zero;
     }
 }

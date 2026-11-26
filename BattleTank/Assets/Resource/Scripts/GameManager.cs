@@ -3,7 +3,9 @@ using UnityEngine;
 public class GameManager : MonoBehaviour
 {
     [SerializeField] private BaseProtegida baseProtegida;
-    [SerializeField] private VidaTanque enemigo;
+
+    [SerializeField] private BaseProtegida baseEnemiga;
+
     [SerializeField] private PlayerController inputJugador;
     [SerializeField] private PoolBalas poolBalas;
     [SerializeField] private VidaTanque vidaJugador;
@@ -14,20 +16,20 @@ public class GameManager : MonoBehaviour
     private void OnEnable()
     {
         baseProtegida.Destruida += Perder;
-        enemigo.Destruido += Ganar;
+        baseEnemiga.Destruida += Ganar;
         vidaJugador.Destruido += PerderPorJugador;
     }
 
     private void OnDisable()
     {
         baseProtegida.Destruida -= Perder;
-        enemigo.Destruido -= Ganar;
+        baseEnemiga.Destruida -= Ganar;
         vidaJugador.Destruido -= PerderPorJugador;
     }
 
     private void Ganar()
     {
-        TerminarPartida("¡Victoria! Defendiste la base.");
+        TerminarPartida("¡Victoria! Destruiste la base enemiga.");
     }
 
     private void Perder()
