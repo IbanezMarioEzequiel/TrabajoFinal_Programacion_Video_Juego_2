@@ -35,6 +35,7 @@ public class LadrilloRed : NetworkBehaviour, IImpactable
     private void AlCambiarEstado(bool anterior, bool actual)
     {
         MostrarEstado(actual);
+        if(actual) AudioTactico.Emitir(SonidoBT.Impacto);
     }
 
     private void MostrarEstado(bool estaDestruido)

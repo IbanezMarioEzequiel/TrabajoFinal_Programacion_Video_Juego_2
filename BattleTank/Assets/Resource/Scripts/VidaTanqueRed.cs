@@ -67,6 +67,7 @@ public class VidaTanqueRed : NetworkBehaviour, IImpactable
     private void AlCambiarVida(int anterior, int actual)
     {
         MostrarVida(actual);
+        if(actual<anterior) AudioTactico.Emitir(actual==0?SonidoBT.Explosion:SonidoBT.Impacto);
     }
 
     private void MostrarVida(int actual)

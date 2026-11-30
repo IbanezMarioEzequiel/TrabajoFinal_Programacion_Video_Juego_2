@@ -1,7 +1,6 @@
 using System;
 using System.Globalization;
 using Unity.Netcode;
-using UnityEditor.PackageManager;
 using UnityEngine;
 
 [RequireComponent(typeof(PlayerMovement))]
@@ -48,8 +47,13 @@ public class PlayerControllerRed : NetworkBehaviour
 
     private void Update()
     {
-        if (partida.Terminada) return;
+        if (!IsSpawned || !IsOwner || partida == null || partida.Terminada) return;
 
+        if (!vidaTanque.EstaVivo)
+        {
+            ultimaEnviada=Direccion.Quieto;
+            return;
+        }
         if (Input.GetKeyDown(KeyCode.Space) || Input.GetMouseButtonDown(0))
         {
             comandoDisparar.Execute();
@@ -60,12 +64,6 @@ public class PlayerControllerRed : NetworkBehaviour
 
         ultimaEnviada = actual;
         EnviarDireccionRpc(actual);
-
-        if (!vidaTanque.EstaVivo)
-        {
-            ultimaEnviada = Direccion.Quieto;
-            return;
-        }
     }
 
     private Direccion LeerDireccion()
@@ -112,6 +110,7 @@ public class PlayerControllerRed : NetworkBehaviour
 
         LayerMask objetivos = esTanqueAzul ? objetivosDelAzul : objetivosDelRojo;
 
+        AudioTactico.Tocar(true);
         poolVisual.DispararDesde(posicion, rotacion, objetivos);
     }
 

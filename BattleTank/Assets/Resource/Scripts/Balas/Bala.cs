@@ -8,14 +8,16 @@ public class Bala : MonoBehaviour
     private LayerMask capasDeImpacto;
 
     private float tiempoRestante;
+    private int potencia;
 
     public void Lanzar(Transform puntoDisparo, LayerMask capasDelDisparo)
     {
         Lanzar(puntoDisparo.position, puntoDisparo.rotation, capasDelDisparo);
     }
 
-    public void Lanzar(Vector3 posicion, Quaternion rotacion, LayerMask capasDelDisparo)
+    public void Lanzar(Vector3 posicion, Quaternion rotacion, LayerMask capasDelDisparo, int dano=1)
     {
+        potencia=dano;
         capasDeImpacto = capasDelDisparo;
         transform.SetPositionAndRotation(posicion, rotacion);
         tiempoRestante = duracion;
@@ -38,7 +40,9 @@ public class Bala : MonoBehaviour
             Collider2D colliderAlcanzado = impacto.collider;
             gameObject.SetActive(false);
 
-            if (colliderAlcanzado.TryGetComponent<IImpactable>(out var objetivo))
+            if (colliderAlcanzado.TryGetComponent<IImpactoConDano>(out var tanque))
+                tanque.RecibirImpacto(potencia);
+            else if (colliderAlcanzado.TryGetComponent<IImpactable>(out var objetivo))
             {
                 objetivo.RecibirImpacto();
             }
